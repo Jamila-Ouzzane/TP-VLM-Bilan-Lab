@@ -1,0 +1,43 @@
+{
+  "resume": {
+    "ok": 0,
+    "ecart": 2,
+    "indetermine": 2,
+    "equilibre_N": "indetermine",
+    "equilibre_N1": "indetermine"
+  },
+  "controles": [
+    {
+      "check": "M:TOTAL (A+B+C+D+E)",
+      "col": "montant_net_N",
+      "statut": "ecart",
+      "attendu": "11592756.77",
+      "calcule": "25837247.18",
+      "page": "passif"
+    },
+    {
+      "check": "M:TOTAL (A+B+C+D+E)",
+      "col": "montant_net_N1",
+      "statut": "ecart",
+      "attendu": "11538218.11",
+      "calcule": "24158256.95",
+      "page": "passif"
+    },
+    {
+      "check": "B:actif=passif",
+      "col": "montant_net_N",
+      "statut": "indetermine",
+      "page": "bilan",
+      "attendu": null,
+      "calcule": "11592756.77"
+    },
+    {
+      "check": "B:actif=passif",
+      "col": "montant_net_N1",
+      "statut": "indetermine",
+      "page": "bilan",
+      "attendu": null,
+      "calcule": "11538218.11"
+    }
+  ]
+}

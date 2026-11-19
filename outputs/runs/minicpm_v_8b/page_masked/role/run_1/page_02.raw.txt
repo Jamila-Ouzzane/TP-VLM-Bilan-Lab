@@ -1,0 +1,252 @@
+{
+  "nature": "passif",
+  "exercice_clos": "2024-12-31",
+  "unité": "MAD",
+  "lignes": [
+    {
+      "poste": "Capital social ou personnel (1)",
+      "type": "rubrique",
+      "rubrique": "Capital social ou personnel (1)",
+      "montant_net_N": "9 665 481,84",
+      "montant_net_N1": "8 831 813,73"
+    },
+    {
+      "poste": "Actionnaires, capital souscrit Non appelé",
+      "type": "rubrique",
+      "rubrique": "Actionnaires, capital souscrit Non appelé",
+      "montant_net_N": "500 000,00",
+      "montant_net_N1": "500 000,00"
+    },
+    {
+      "poste": "Primes d'émission, de fusion et d'apport",
+      "type": "rubrique",
+      "rubrique": "Primes d'émission, de fusion et d'apport",
+      "montant_net_N": "10 000,00",
+      "montant_net_N1": "10 000,00"
+    },
+    {
+      "poste": "Ecart de réévaluation",
+      "type": "rubrique",
+      "rubrique": "Ecart de réévaluation",
+      "montant_net_N": "10 000,00",
+      "montant_net_N1": "10 000,00"
+    },
+    {
+      "poste": "Réserves légales",
+      "type": "rubrique",
+      "rubrique": "Réserves légales",
+      "montant_net_N": "10 000,00",
+      "montant_net_N1": "10 000,00"
+    },
+    {
+      "poste": "Autres réserves",
+      "type": "rubrique",
+      "rubrique": "Autres réserves",
+      "montant_net_N": "-20 171,22",
+      "montant_net_N1": "-20 171,22"
+    },
+    {
+      "poste": "Reporté à nouveau (2)",
+      "type": "rubrique",
+      "rubrique": "Reporté à nouveau (2)",
+      "montant_net_N": "8 341 984,95",
+      "montant_net_N1": "7 882 724,80"
+    },
+    {
+      "poste": "Résultat nets en instance d'affaction (2)",
+      "type": "rubrique",
+      "rubrique": "Résultat nets en instance d'affaction (2)",
+      "montant_net_N": "833 668,11",
+      "montant_net_N1": "459 260,15"
+    },
+    {
+      "poste": "Résultat net de l'exercice (2)",
+      "type": "rubrique",
+      "rubrique": "Résultat net de l'exercice (2)",
+      "montant_net_N": "833 668,11",
+      "montant_net_N1": "459 260,15"
+    },
+    {
+      "poste": "Capital propres assimilés",
+      "type": "rubrique",
+      "rubrique": "Capital propres assimilés",
+      "montant_net_N": "833 668,11",
+      "montant_net_N1": "459 260,15"
+    },
+    {
+      "poste": "Subvention d'investissement",
+      "type": "rubrique",
+      "rubrique": "Subvention d'investissement",
+      "montant_net_N": "2 147 840,93",
+      "montant_net_N1": "2 566 970,38"
+    },
+    {
+      "poste": "Dépenses de financement",
+      "type": "rubrique",
+      "rubrique": "Dépenses de financement",
+      "montant_net_N": "2 147 840,93",
+      "montant_net_N1": "2 566 970,38"
+    },
+    {
+      "poste": "Emprunts obligataires",
+      "type": "rubrique",
+      "rubrique": "Emprunts obligataires",
+      "montant_net_N": "2 147 840,93",
+      "montant_net_N1": "2 566 970,38"
+    },
+    {
+      "poste": "Autres dettes de financement",
+      "type": "rubrique",
+      "rubrique": "Autres dettes de financement",
+      "montant_net_N": "2 147 840,93",
+      "montant_net_N1": "2 566 970,38"
+    },
+    {
+      "poste": "Provisions durables pour risques et charges",
+      "type": "rubrique",
+      "rubrique": "Provisions durables pour risques et charges",
+      "montant_net_N": "139 434,00",
+      "montant_net_N1": "139 434,00"
+    },
+    {
+      "poste": "Provisions pour risques",
+      "type": "rubrique",
+      "rubrique": "Provisions pour risques",
+      "montant_net_N": "139 434,00",
+      "montant_net_N1": "139 434,00"
+    },
+    {
+      "poste": "Provisions pour charge",
+      "type": "rubrique",
+      "rubrique": "Provisions pour charge",
+      "montant_net_N": "139 434,00",
+      "montant_net_N1": "139 434,00"
+    },
+    {
+      "poste": "Ecart de conversion - passif",
+      "type": "rubrique",
+      "rubrique": "Ecart de conversion - passif",
+      "montant_net_N": "11 952 756,77",
+      "montant_net_N1": "11 538 218,11"
+    },
+    {
+      "poste": "Augmentation des créances immobilisées",
+      "type": "rubrique",
+      "rubrique": "Augmentation des créances immobilisées",
+      "montant_net_N": "8 749 120,96",
+      "montant_net_N1": "9 714 581,11"
+    },
+    {
+      "poste": "Diminution des dettes de financement",
+      "type": "rubrique",
+      "rubrique": "Diminution des dettes de financement",
+      "montant_net_N": "98 041,80",
+      "montant_net_N1": "66 800,50"
+    },
+    {
+      "poste": "Total (A+B+C+D+E)",
+      "type": "total",
+      "rubrique": "Total (A+B+C+D+E)",
+      "montant_net_N": "11 952 756,77",
+      "montant_net_N1": "11 538 218,11"
+    },
+    {
+      "poste": "Fournisseurs et comptes traités",
+      "type": "rubrique",
+      "rubrique": "Fournisseurs et comptes traités",
+      "montant_net_N": "8 749 120,96",
+      "montant_net_N1": "9 714 581,11"
+    },
+    {
+      "poste": "Clients créduits, avances et acquis",
+      "type": "rubrique",
+      "rubrique": "Clients créduits, avances et acquis",
+      "montant_net_N": "6 069,00",
+      "montant_net_N1": "49 847,72"
+    },
+    {
+      "poste": "Personnel - créduiteur",
+      "type": "rubrique",
+      "rubrique": "Personnel - créduiteur",
+      "montant_net_N": "28 594,50",
+      "montant_net_N1": "16 423,98"
+    },
+    {
+      "poste": "Organisme sociaux",
+      "type": "rubrique",
+      "rubrique": "Organisme sociaux",
+      "montant_net_N": "229 371,67",
+      "montant_net_N1": "233 993,94"
+    },
+    {
+      "poste": "Etat - Créduiteur",
+      "type": "rubrique",
+      "rubrique": "Etat - Créduiteur",
+      "montant_net_N": "8 387 034,99",
+      "montant_net_N1": "9 341 514,97"
+    },
+    {
+      "poste": "Comptes d'associés créduites",
+      "type": "rubrique",
+      "rubrique": "Comptes d'associés créduites",
+      "montant_net_N": "8 387 034,99",
+      "montant_net_N1": "9 341 514,97"
+    },
+    {
+      "poste": "Autres créanciers",
+      "type": "rubrique",
+      "rubrique": "Autres créanciers",
+      "montant_net_N": "8 387 034,99",
+      "montant_net_N1": "9 341 514,97"
+    },
+    {
+      "poste": "Total II (F+G+H)",
+      "type": "total",
+      "rubrique": "Total II (F+G+H)",
+      "montant_net_N": "8 749 120,96",
+      "montant_net_N1": "9 714 581,11"
+    },
+    {
+      "poste": "Tresorerie - passif",
+      "type": "rubrique",
+      "rubrique": "Tresorerie - passif",
+      "montant_net_N": "418,74",
+      "montant_net_N1": "418,74"
+    },
+    {
+      "poste": "Crédits d'escompte",
+      "type": "rubrique",
+      "rubrique": "Crédits d'escompte",
+      "montant_net_N": "418,74",
+      "montant_net_N1": "418,74"
+    },
+    {
+      "poste": "Crédit de treésorier",
+      "type": "rubrique",
+      "rubrique": "Crédit de treésorier",
+      "montant_net_N": "418,74",
+      "montant_net_N1": "418,74"
+    },
+    {
+      "poste": "Banques (Solides créduites)",
+      "type": "rubrique",
+      "rubrique": "Banques (Solides créduites)",
+      "montant_net_N": "418,74",
+      "montant_net_N1": "418,74"
+    },
+    {
+      "poste": "Total III",
+      "type": "total",
+      "rubrique": "Total III",
+      "montant_net_N": "418,74",
+      "montant_net_N1": "418,74"
+    },
+    {
+      "poste": "Total I+II+III",
+      "type": "total",
+      "rubrique": "Total I+II+III",
+      "montant_net_N": "20 702 296,47",
+      "montant_net_N1": "21 253 217,96"
+    }
+  ]
+}

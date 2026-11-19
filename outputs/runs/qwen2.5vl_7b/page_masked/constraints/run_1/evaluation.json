@@ -1,0 +1,224 @@
+{
+  "exactitude": 0.875,
+  "cellules_ok": 98,
+  "cellules_total": 112,
+  "exactitude_globale": 0.9065,
+  "toutes_cellules_ok": 252,
+  "toutes_cellules": 278,
+  "inventes": 12,
+  "lignes_trouvees": 90,
+  "lignes_ref": 90,
+  "types_erreurs": {
+    "invente": 12,
+    "manquant": 14
+  },
+  "pages": [
+    {
+      "nature": "actif",
+      "cellules_ok": 54,
+      "cellules_total": 68,
+      "toutes_cellules_ok": 170,
+      "toutes_cellules": 196,
+      "lignes_trouvees": 49,
+      "lignes_ref": 49,
+      "lignes_extraites": 49,
+      "date_ok": true,
+      "erreurs": [
+        {
+          "ligne": "IMMOBILISATIONS INCORPORELLES",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "15600.00",
+          "type": "invente"
+        },
+        {
+          "ligne": "IMMOBILISATIONS INCORPORELLES",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "15600.00",
+          "type": "invente"
+        },
+        {
+          "ligne": "Brevets, marques , droits et valeurs similaires",
+          "col": "brut_N",
+          "ref": "15600.00",
+          "pred": null,
+          "type": "manquant"
+        },
+        {
+          "ligne": "Brevets, marques , droits et valeurs similaires",
+          "col": "amort_prov_N",
+          "ref": "15600.00",
+          "pred": null,
+          "type": "manquant"
+        },
+        {
+          "ligne": "Constructions",
+          "col": "brut_N",
+          "ref": "2476201.66",
+          "pred": null,
+          "type": "manquant"
+        },
+        {
+          "ligne": "Constructions",
+          "col": "amort_prov_N",
+          "ref": "1978700.24",
+          "pred": null,
+          "type": "manquant"
+        },
+        {
+          "ligne": "Constructions",
+          "col": "montant_net_N",
+          "ref": "497501.42",
+          "pred": null,
+          "type": "manquant"
+        },
+        {
+          "ligne": "Constructions",
+          "col": "montant_net_N1",
+          "ref": "614626.42",
+          "pred": null,
+          "type": "manquant"
+        },
+        {
+          "ligne": "Installations techniques, matériel et outillage",
+          "col": "brut_N",
+          "ref": "23187.60",
+          "pred": null,
+          "type": "manquant"
+        },
+        {
+          "ligne": "Installations techniques, matériel et outillage",
+          "col": "amort_prov_N",
+          "ref": "23187.60",
+          "pred": null,
+          "type": "manquant"
+        },
+        {
+          "ligne": "Matériel de transport",
+          "col": "brut_N",
+          "ref": "551457.34",
+          "pred": null,
+          "type": "manquant"
+        },
+        {
+          "ligne": "Matériel de transport",
+          "col": "amort_prov_N",
+          "ref": "551457.34",
+          "pred": null,
+          "type": "manquant"
+        },
+        {
+          "ligne": "Mobilier, matériel de bureau et aménagements",
+          "col": "brut_N",
+          "ref": "311753.85",
+          "pred": null,
+          "type": "manquant"
+        },
+        {
+          "ligne": "Mobilier, matériel de bureau et aménagements",
+          "col": "amort_prov_N",
+          "ref": "262424.66",
+          "pred": null,
+          "type": "manquant"
+        },
+        {
+          "ligne": "Mobilier, matériel de bureau et aménagements",
+          "col": "montant_net_N",
+          "ref": "49329.19",
+          "pred": null,
+          "type": "manquant"
+        },
+        {
+          "ligne": "Mobilier, matériel de bureau et aménagements",
+          "col": "montant_net_N1",
+          "ref": "51410.26",
+          "pred": null,
+          "type": "manquant"
+        },
+        {
+          "ligne": "CREANCES DE L'ACTIF CIRCULANT",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "18311788.75",
+          "type": "invente"
+        },
+        {
+          "ligne": "Fournisseurs débiteurs, avances et acomptes",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "1619.34",
+          "type": "invente"
+        },
+        {
+          "ligne": "Clients et comptes rattachés",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "18300692.45",
+          "type": "invente"
+        },
+        {
+          "ligne": "Personnel - débiteur",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "7.96",
+          "type": "invente"
+        },
+        {
+          "ligne": "Etat - débiteur",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "9469.00",
+          "type": "invente"
+        },
+        {
+          "ligne": "TOTAL II",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "18311788.75",
+          "type": "invente"
+        },
+        {
+          "ligne": "TRESORERIE - ACTIF",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "1841433.36",
+          "type": "invente"
+        },
+        {
+          "ligne": "Banques, T.G. et C.P. débiteurs",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "1747266.28",
+          "type": "invente"
+        },
+        {
+          "ligne": "Caisses, régie d'avances et accréditifs",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "94167.08",
+          "type": "invente"
+        },
+        {
+          "ligne": "TOTAL III",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "1841433.36",
+          "type": "invente"
+        }
+      ]
+    },
+    {
+      "nature": "passif",
+      "cellules_ok": 44,
+      "cellules_total": 44,
+      "toutes_cellules_ok": 82,
+      "toutes_cellules": 82,
+      "lignes_trouvees": 41,
+      "lignes_ref": 41,
+      "lignes_extraites": 41,
+      "date_ok": true,
+      "erreurs": []
+    }
+  ]
+}

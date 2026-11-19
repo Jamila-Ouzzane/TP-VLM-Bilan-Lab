@@ -1,0 +1,53 @@
+{
+  "backend": "ollama",
+  "model": "minicpm-v:8b",
+  "variant": "constraints",
+  "run": 1,
+  "doc": "bilan_group_9",
+  "images": "masked",
+  "mode": "page",
+  "num_ctx": 9216,
+  "utc": "2026-11-17T19:45:13.141035+00:00",
+  "calls": [
+    {
+      "wall_s": 382.21,
+      "load_s": 0.18,
+      "prompt_eval_s": 3.96,
+      "eval_s": 377.75,
+      "input_tokens": 1178,
+      "output_tokens": 5632,
+      "done_reason": "length",
+      "image_size": [
+        1131,
+        1600
+      ],
+      "tag": "page_01",
+      "json_strict": false,
+      "json_ok": false,
+      "schema_ok": false,
+      "parse_error": "invalid JSON: Expecting ',' delimiter: line 428 column 6 (char 12720)",
+      "schema_error": "not an object",
+      "n_lignes": 0
+    },
+    {
+      "wall_s": 394.33,
+      "load_s": 0.04,
+      "prompt_eval_s": 3.58,
+      "eval_s": 390.5,
+      "input_tokens": 1156,
+      "output_tokens": 5632,
+      "done_reason": "length",
+      "image_size": [
+        1131,
+        1600
+      ],
+      "tag": "page_02",
+      "json_strict": false,
+      "json_ok": false,
+      "schema_ok": false,
+      "parse_error": "invalid JSON: Expecting ',' delimiter: line 152 column 6 (char 3887)",
+      "schema_error": "not an object",
+      "n_lignes": 0
+    }
+  ]
+}

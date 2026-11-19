@@ -1,0 +1,160 @@
+{
+  "nature": "actif",
+  "exercice_clos": "31/12/2024",
+  "unite": null,
+  "lignes": [
+    {
+      "poste": "STOCKS",
+      "type": "rubrique",
+      "rubrique": null,
+      "brut_N": null,
+      "amort_prov_N": null,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "Marchandises",
+      "type": "poste",
+      "rubrique": "STOCKS",
+      "brut_N": null,
+      "amort_prov_N": null,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "Matières et fournitures consommables",
+      "type": "poste",
+      "rubrique": "STOCKS",
+      "brut_N": null,
+      "amort_prov_N": null,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "Produits en cours",
+      "type": "poste",
+      "rubrique": "STOCKS",
+      "brut_N": null,
+      "amort_prov_N": null,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "Produits intermédiaires et produits résiduels",
+      "type": "poste",
+      "rubrique": "STOCKS",
+      "brut_N": null,
+      "amort_prov_N": null,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "Produits finis",
+      "type": "poste",
+      "rubrique": "STOCKS",
+      "brut_N": null,
+      "amort_prov_N": null,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "CREANCES DE L'ACTIF CIRCULANT",
+      "type": "rubrique",
+      "rubrique": null,
+      "brut_N": 18311788.75,
+      "amort_prov_N": null,
+      "montant_net_N": 18311788.75,
+      "montant_net_N1": 18820979.82
+    },
+    {
+      "poste": "Fournisseurs débiteurs, avances et acomptes",
+      "type": "poste",
+      "rubrique": "CREANCES DE L'ACTIF CIRCULANT",
+      "brut_N": 1619.34,
+      "amort_prov_N": null,
+      "montant_net_N": 1619.34,
+      "montant_net_N1": 1619.34
+    },
+    {
+      "poste": "Clients et comptes rattachés",
+      "type": "poste",
+      "rubrique": "CREANCES DE L'ACTIF CIRCULANT",
+      "brut_N": 18300692.45,
+      "amort_prov_N": null,
+      "montant_net_N": 18300692.45,
+      "montant_net_N1": 18556410.52
+    },
+    {
+      "poste": "Personnel - débiteur",
+      "type": "poste",
+      "rubrique": "CREANCES DE L'ACTIF CIRCULANT",
+      "brut_N": 7.96,
+      "amort_prov_N": null,
+      "montant_net_N": 7.96,
+      "montant_net_N1": 7.96
+    },
+    {
+      "poste": "Etat - débiteur",
+      "type": "poste",
+      "rubrique": "CREANCES DE L'ACTIF CIRCULANT",
+      "brut_N": 9469.00,
+      "amort_prov_N": null,
+      "montant_net_N": 9469.00,
+      "montant_net_N1": 262942.00
+    },
+    {
+      "poste": "Comptes d'associés - débiteur",
+      "type": "poste",
+      "rubrique": "CREANCES DE L'ACTIF CIRCULANT",
+      "brut_N": null,
+      "amort_prov_N": null,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "Autres débiteurs",
+      "type": "poste",
+      "rubrique": "CREANCES DE L'ACTIF CIRCULANT",
+      "brut_N": null,
+      "amort_prov_N": null,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "Comptes de régularisations - actif",
+      "type": "poste",
+      "rubrique": "CREANCES DE L'ACTIF CIRCULANT",
+      "brut_N": null,
+      "amort_prov_N": null,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "TITRES ET VALEURS DE PLACEMENT",
+      "type": "rubrique",
+      "rubrique": null,
+      "brut_N": null,
+      "amort_prov_N": null,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "ECARTS DE CONVERSION - ACTIF",
+      "type": "rubrique",
+      "rubrique": null,
+      "brut_N": null,
+      "amort_prov_N": null,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "TOTAL II",
+      "type": "total",
+      "rubrique": null,
+      "brut_N": 18311788.75,
+      "amort_prov_N": null,
+      "montant_net_N": 18311788.75,
+      "montant_net_N1": 18820979.82
+    }
+  ]
+}

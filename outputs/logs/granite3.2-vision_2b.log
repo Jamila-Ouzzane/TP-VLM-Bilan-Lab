@@ -1,0 +1,7 @@
+[     33s] granite3.2-vision:2b baseline     run 1: acc=0.000 (0/112) strict=False schema=False checks ok/ecart/indet=0/0/2 lat=32.6s 
+   ollama ps: [{'name': 'granite3.2-vision:2b', 'size_gb': 2.13, 'vram_gb': 2.13, 'gpu_share': 1.0, 'context': 9216}]
+[     43s] granite3.2-vision:2b role         run 1: acc=0.000 (0/112) strict=False schema=False checks ok/ecart/indet=0/0/2 lat=9.8s 
+[     77s] granite3.2-vision:2b constraints  run 1: acc=0.000 (0/112) strict=False schema=False checks ok/ecart/indet=0/0/2 lat=33.2s 
+[     98s] granite3.2-vision:2b fewshot      run 1: acc=0.000 (0/112) strict=False schema=False checks ok/ecart/indet=0/0/2 lat=20.9s 
+[    110s] granite3.2-vision:2b json_mode    run 1: acc=0.000 (0/112) strict=False schema=False checks ok/ecart/indet=0/0/2 lat=10.7s 
+[    122s] granite3.2-vision:2b schema       run 1: acc=0.000 (0/112) strict=False schema=False checks ok/ecart/indet=0/0/2 lat=11.6s 

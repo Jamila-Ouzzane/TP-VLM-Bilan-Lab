@@ -1,0 +1,187 @@
+{
+  "resume": {
+    "ok": 0,
+    "ecart": 20,
+    "indetermine": 2,
+    "equilibre_N": "indetermine",
+    "equilibre_N1": "indetermine"
+  },
+  "controles": [
+    {
+      "check": "R:CAPITAUX PROPRES",
+      "col": "montant_net_N",
+      "statut": "ecart",
+      "attendu": "9665481.84",
+      "calcule": "9236392.91",
+      "page": "passif"
+    },
+    {
+      "check": "R:CAPITAUX PROPRES",
+      "col": "montant_net_N1",
+      "statut": "ecart",
+      "attendu": "8831813.73",
+      "calcule": "8861984.95",
+      "page": "passif"
+    },
+    {
+      "check": "M:CAPITAUX PROPRES ASS",
+      "col": "montant_net_N",
+      "statut": "ecart",
+      "attendu": "833668.11",
+      "calcule": "9665481.84",
+      "page": "passif"
+    },
+    {
+      "check": "M:CAPITAUX PROPRES ASS",
+      "col": "montant_net_N1",
+      "statut": "ecart",
+      "attendu": "459260.15",
+      "calcule": "8831813.73",
+      "page": "passif"
+    },
+    {
+      "check": "G:TOTAL I+II+III",
+      "col": "montant_net_N",
+      "statut": "ecart",
+      "attendu": "2566970.38",
+      "calcule": "833668.11",
+      "page": "passif"
+    },
+    {
+      "check": "G:TOTAL I+II+III",
+      "col": "montant_net_N1",
+      "statut": "ecart",
+      "attendu": "2566970.38",
+      "calcule": "459260.15",
+      "page": "passif"
+    },
+    {
+      "check": "G:TOTAL I+II+III",
+      "col": "montant_net_N",
+      "statut": "ecart",
+      "attendu": "11952756.77",
+      "calcule": "833668.11",
+      "page": "passif"
+    },
+    {
+      "check": "G:TOTAL I+II+III",
+      "col": "montant_net_N1",
+      "statut": "ecart",
+      "attendu": "11538218.11",
+      "calcule": "459260.15",
+      "page": "passif"
+    },
+    {
+      "check": "G:TOTAL I+II+III",
+      "col": "montant_net_N",
+      "statut": "ecart",
+      "attendu": "11952756.77",
+      "calcule": "833668.11",
+      "page": "passif"
+    },
+    {
+      "check": "G:TOTAL I+II+III",
+      "col": "montant_net_N1",
+      "statut": "ecart",
+      "attendu": "11538218.11",
+      "calcule": "459260.15",
+      "page": "passif"
+    },
+    {
+      "check": "G:TOTAL I+II+III",
+      "col": "montant_net_N",
+      "statut": "ecart",
+      "attendu": "8749120.96",
+      "calcule": "833668.11",
+      "page": "passif"
+    },
+    {
+      "check": "G:TOTAL I+II+III",
+      "col": "montant_net_N1",
+      "statut": "ecart",
+      "attendu": "9714581.10",
+      "calcule": "459260.15",
+      "page": "passif"
+    },
+    {
+      "check": "G:TOTAL I+II+III",
+      "col": "montant_net_N",
+      "statut": "ecart",
+      "attendu": "8749120.96",
+      "calcule": "833668.11",
+      "page": "passif"
+    },
+    {
+      "check": "G:TOTAL I+II+III",
+      "col": "montant_net_N1",
+      "statut": "ecart",
+      "attendu": "9714581.10",
+      "calcule": "459260.15",
+      "page": "passif"
+    },
+    {
+      "check": "G:TOTAL I+II+III",
+      "col": "montant_net_N",
+      "statut": "ecart",
+      "attendu": "418748.14",
+      "calcule": "833668.11",
+      "page": "passif"
+    },
+    {
+      "check": "G:TOTAL I+II+III",
+      "col": "montant_net_N1",
+      "statut": "ecart",
+      "attendu": "418748.14",
+      "calcule": "459260.15",
+      "page": "passif"
+    },
+    {
+      "check": "G:TOTAL I+II+III",
+      "col": "montant_net_N",
+      "statut": "ecart",
+      "attendu": "418748.14",
+      "calcule": "833668.11",
+      "page": "passif"
+    },
+    {
+      "check": "G:TOTAL I+II+III",
+      "col": "montant_net_N1",
+      "statut": "ecart",
+      "attendu": "418748.14",
+      "calcule": "459260.15",
+      "page": "passif"
+    },
+    {
+      "check": "G:TOTAL I+II+III",
+      "col": "montant_net_N",
+      "statut": "ecart",
+      "attendu": "20702296.47",
+      "calcule": "833668.11",
+      "page": "passif"
+    },
+    {
+      "check": "G:TOTAL I+II+III",
+      "col": "montant_net_N1",
+      "statut": "ecart",
+      "attendu": "21253217.96",
+      "calcule": "459260.15",
+      "page": "passif"
+    },
+    {
+      "check": "B:actif=passif",
+      "col": "montant_net_N",
+      "statut": "indetermine",
+      "page": "bilan",
+      "attendu": null,
+      "calcule": "20702296.47"
+    },
+    {
+      "check": "B:actif=passif",
+      "col": "montant_net_N1",
+      "statut": "indetermine",
+      "page": "bilan",
+      "attendu": null,
+      "calcule": "21253217.96"
+    }
+  ]
+}

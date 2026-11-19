@@ -1,0 +1,140 @@
+{
+  "backend": "ollama",
+  "model": "qwen3-vl:4b-instruct",
+  "variant": "schema",
+  "run": 1,
+  "doc": "bilan_group_9",
+  "images": "masked",
+  "mode": "strips",
+  "num_ctx": 9216,
+  "think": null,
+  "utc": "2026-11-18T13:24:03.437490+00:00",
+  "calls": [
+    {
+      "wall_s": 65.93,
+      "load_s": 0.04,
+      "prompt_eval_s": 0.58,
+      "eval_s": 64.92,
+      "input_tokens": 3726,
+      "output_tokens": 2359,
+      "done_reason": "stop",
+      "thinking_chars": 0,
+      "image_size": [
+        1600,
+        1280
+      ],
+      "tag": "page_01_strip_1",
+      "json_strict": true,
+      "json_ok": true,
+      "schema_ok": true,
+      "parse_error": null,
+      "schema_error": null,
+      "n_lignes": 26
+    },
+    {
+      "wall_s": 40.19,
+      "load_s": 0.01,
+      "prompt_eval_s": 0.56,
+      "eval_s": 39.2,
+      "input_tokens": 3226,
+      "output_tokens": 1472,
+      "done_reason": "stop",
+      "thinking_chars": 0,
+      "image_size": [
+        1600,
+        945
+      ],
+      "tag": "page_01_strip_2",
+      "json_strict": true,
+      "json_ok": true,
+      "schema_ok": true,
+      "parse_error": null,
+      "schema_error": null,
+      "n_lignes": 17
+    },
+    {
+      "wall_s": 18.12,
+      "load_s": 0.01,
+      "prompt_eval_s": 0.55,
+      "eval_s": 17.31,
+      "input_tokens": 2771,
+      "output_tokens": 683,
+      "done_reason": "stop",
+      "thinking_chars": 0,
+      "image_size": [
+        1600,
+        554
+      ],
+      "tag": "page_01_strip_3",
+      "json_strict": true,
+      "json_ok": true,
+      "schema_ok": true,
+      "parse_error": null,
+      "schema_error": null,
+      "n_lignes": 6
+    },
+    {
+      "wall_s": 44.09,
+      "load_s": 0.01,
+      "prompt_eval_s": 0.59,
+      "eval_s": 43.17,
+      "input_tokens": 3848,
+      "output_tokens": 1587,
+      "done_reason": "stop",
+      "thinking_chars": 0,
+      "image_size": [
+        1600,
+        1397
+      ],
+      "tag": "page_02_strip_1",
+      "json_strict": true,
+      "json_ok": true,
+      "schema_ok": true,
+      "parse_error": null,
+      "schema_error": null,
+      "n_lignes": 23
+    },
+    {
+      "wall_s": 23.22,
+      "load_s": 0.01,
+      "prompt_eval_s": 0.55,
+      "eval_s": 22.34,
+      "input_tokens": 2798,
+      "output_tokens": 886,
+      "done_reason": "stop",
+      "thinking_chars": 0,
+      "image_size": [
+        1600,
+        742
+      ],
+      "tag": "page_02_strip_2",
+      "json_strict": true,
+      "json_ok": true,
+      "schema_ok": true,
+      "parse_error": null,
+      "schema_error": null,
+      "n_lignes": 12
+    },
+    {
+      "wall_s": 12.03,
+      "load_s": 0.01,
+      "prompt_eval_s": 0.53,
+      "eval_s": 11.28,
+      "input_tokens": 2712,
+      "output_tokens": 450,
+      "done_reason": "stop",
+      "thinking_chars": 0,
+      "image_size": [
+        1600,
+        530
+      ],
+      "tag": "page_02_strip_3",
+      "json_strict": true,
+      "json_ok": true,
+      "schema_ok": true,
+      "parse_error": null,
+      "schema_error": null,
+      "n_lignes": 6
+    }
+  ]
+}

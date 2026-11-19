@@ -1,0 +1,52 @@
+{
+  "backend": "ollama",
+  "model": "gemma3:4b",
+  "variant": "role",
+  "run": 1,
+  "doc": "bilan_group_9",
+  "images": "masked",
+  "mode": "page",
+  "utc": "2026-11-17T16:38:54.958142+00:00",
+  "calls": [
+    {
+      "wall_s": 45.64,
+      "load_s": 0.04,
+      "prompt_eval_s": 27.65,
+      "eval_s": 17.78,
+      "input_tokens": 472,
+      "output_tokens": 921,
+      "done_reason": "stop",
+      "image_size": [
+        1131,
+        1600
+      ],
+      "tag": "page_01",
+      "json_strict": false,
+      "json_ok": false,
+      "schema_ok": false,
+      "parse_error": "invalid JSON: Expecting ',' delimiter: line 10 column 23 (char 237)",
+      "schema_error": "not an object",
+      "n_lignes": 0
+    },
+    {
+      "wall_s": 53.39,
+      "load_s": 0.04,
+      "prompt_eval_s": 27.11,
+      "eval_s": 26.02,
+      "input_tokens": 447,
+      "output_tokens": 1337,
+      "done_reason": "stop",
+      "image_size": [
+        1131,
+        1600
+      ],
+      "tag": "page_02",
+      "json_strict": false,
+      "json_ok": true,
+      "schema_ok": false,
+      "parse_error": null,
+      "schema_error": "2 validation errors for PagePassif",
+      "n_lignes": 17
+    }
+  ]
+}

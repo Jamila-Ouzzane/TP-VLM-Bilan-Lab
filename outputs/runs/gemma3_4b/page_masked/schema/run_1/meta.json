@@ -1,0 +1,52 @@
+{
+  "backend": "ollama",
+  "model": "gemma3:4b",
+  "variant": "schema",
+  "run": 1,
+  "doc": "bilan_group_9",
+  "images": "masked",
+  "mode": "page",
+  "utc": "2026-11-17T16:46:45.733776+00:00",
+  "calls": [
+    {
+      "wall_s": 55.85,
+      "load_s": 0.05,
+      "prompt_eval_s": 0.43,
+      "eval_s": 55.11,
+      "input_tokens": 1987,
+      "output_tokens": 2741,
+      "done_reason": "stop",
+      "image_size": [
+        1131,
+        1600
+      ],
+      "tag": "page_01",
+      "json_strict": true,
+      "json_ok": true,
+      "schema_ok": true,
+      "parse_error": null,
+      "schema_error": null,
+      "n_lignes": 33
+    },
+    {
+      "wall_s": 40.81,
+      "load_s": 0.06,
+      "prompt_eval_s": 0.54,
+      "eval_s": 39.94,
+      "input_tokens": 1903,
+      "output_tokens": 1973,
+      "done_reason": "stop",
+      "image_size": [
+        1131,
+        1600
+      ],
+      "tag": "page_02",
+      "json_strict": true,
+      "json_ok": true,
+      "schema_ok": true,
+      "parse_error": null,
+      "schema_error": null,
+      "n_lignes": 29
+    }
+  ]
+}

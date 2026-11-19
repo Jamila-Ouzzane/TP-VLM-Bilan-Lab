@@ -1,0 +1,53 @@
+{
+  "backend": "ollama",
+  "model": "granite3.2-vision:2b",
+  "variant": "fewshot",
+  "run": 1,
+  "doc": "bilan_group_9",
+  "images": "masked",
+  "mode": "page",
+  "num_ctx": 16384,
+  "utc": "2026-11-17T16:58:05.242108+00:00",
+  "calls": [
+    {
+      "wall_s": 111.94,
+      "load_s": 0.04,
+      "prompt_eval_s": 3.93,
+      "eval_s": 107.29,
+      "input_tokens": 8875,
+      "output_tokens": 5632,
+      "done_reason": "length",
+      "image_size": [
+        1131,
+        1600
+      ],
+      "tag": "page_01",
+      "json_strict": false,
+      "json_ok": false,
+      "schema_ok": false,
+      "parse_error": "no JSON object found",
+      "schema_error": "not an object",
+      "n_lignes": 0
+    },
+    {
+      "wall_s": 111.33,
+      "load_s": 0.03,
+      "prompt_eval_s": 3.94,
+      "eval_s": 106.87,
+      "input_tokens": 8839,
+      "output_tokens": 5632,
+      "done_reason": "length",
+      "image_size": [
+        1131,
+        1600
+      ],
+      "tag": "page_02",
+      "json_strict": false,
+      "json_ok": false,
+      "schema_ok": false,
+      "parse_error": "invalid JSON: Expecting ':' delimiter: line 3 column 36 (char 51)",
+      "schema_error": "not an object",
+      "n_lignes": 0
+    }
+  ]
+}

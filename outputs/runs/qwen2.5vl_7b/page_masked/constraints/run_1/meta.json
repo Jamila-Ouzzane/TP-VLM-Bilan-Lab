@@ -1,0 +1,53 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5vl:7b",
+  "variant": "constraints",
+  "run": 1,
+  "doc": "bilan_group_9",
+  "images": "masked",
+  "mode": "page",
+  "num_ctx": 9216,
+  "utc": "2026-11-17T21:39:30.090593+00:00",
+  "calls": [
+    {
+      "wall_s": 392.11,
+      "load_s": 0.08,
+      "prompt_eval_s": 0.55,
+      "eval_s": 391.09,
+      "input_tokens": 2863,
+      "output_tokens": 4146,
+      "done_reason": "stop",
+      "image_size": [
+        1131,
+        1600
+      ],
+      "tag": "page_01",
+      "json_strict": false,
+      "json_ok": true,
+      "schema_ok": false,
+      "parse_error": null,
+      "schema_error": "66 validation errors for PageActif",
+      "n_lignes": 49
+    },
+    {
+      "wall_s": 280.76,
+      "load_s": 0.03,
+      "prompt_eval_s": 0.56,
+      "eval_s": 279.84,
+      "input_tokens": 2841,
+      "output_tokens": 2880,
+      "done_reason": "stop",
+      "image_size": [
+        1131,
+        1600
+      ],
+      "tag": "page_02",
+      "json_strict": false,
+      "json_ok": true,
+      "schema_ok": false,
+      "parse_error": null,
+      "schema_error": "44 validation errors for PagePassif",
+      "n_lignes": 41
+    }
+  ]
+}

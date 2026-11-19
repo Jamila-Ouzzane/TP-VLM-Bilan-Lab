@@ -1,0 +1,3 @@
+﻿bilan_group_9.pdf: 475s  controles={'ok': 68, 'ecart': 4, 'indetermine': 0, 'equilibre_N': 'ok', 'equilibre_N1': 'ok'}  a_relire=True -> bilan_group_9__qwen3-vl_4b-instruct__masked__ctx12k.json
+   avant_correction  montants=0.786 globale=0.860 ecarts=4
+   apres_correction  montants=0.786 globale=0.860 ecarts=4

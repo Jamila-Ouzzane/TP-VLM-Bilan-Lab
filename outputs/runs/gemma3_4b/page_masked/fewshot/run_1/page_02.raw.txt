@@ -1,0 +1,212 @@
+```json
+{
+  "nature": "passif",
+  "exercice_clos": "31/12/2024",
+  "unite": null,
+  "lignes": [
+    {
+      "poste": "CAPITAL SOCIAL OU PERSONNEL (1)",
+      "type": "rubrique",
+      "rubrique": null,
+      "montant_net_N": 9665461.84,
+      "montant_net_N1": 8831813.73
+    },
+    {
+      "poste": "ACTIOMNERS, CAPITAL SOURS NOU ATTELÉ",
+      "type": "poste",
+      "rubrique": "CAPITAL SOCIAL OU PERSONNEL (1)",
+      "montant_net_N": 500000.00,
+      "montant_net_N1": 500000.00
+    },
+    {
+      "poste": "PRIMES D’ÉMISSION, DE FUSION ET D’APPORT",
+      "type": "poste",
+      "rubrique": "CAPITAL SOCIAL OU PERSONNEL (1)",
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "RESERVE LÉGALE",
+      "type": "rubrique",
+      "rubrique": null,
+      "montant_net_N": 100000.00,
+      "montant_net_N1": 100000.00
+    },
+    {
+      "poste": "AUTRES RÉSERVES",
+      "type": "poste",
+      "rubrique": "RESERVE LÉGALE",
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "REPORT A NOUVEAU (2)",
+      "type": "poste",
+      "rubrique": "CAPITAUX PROPRES",
+      "montant_net_N": -20171.22,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "RÉSULTAT NET EN INSTANCE D’AFFECTATION (2)",
+      "type": "poste",
+      "rubrique": "CAPITAUX PROPRES",
+      "montant_net_N": 718274.80,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "RÉSULTAT NET DE L’EXERCICE (2)",
+      "type": "poste",
+      "rubrique": "CAPITAUX PROPRES",
+      "montant_net_N": 834688.11,
+      "montant_net_N1": 2597415.73
+    },
+    {
+      "poste": "CAPITAUX PROPRES ASSIMILÉS",
+      "type": "rubrique",
+      "rubrique": null,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "SUBVENTION D’INVESTISSEMENT",
+      "type": "poste",
+      "rubrique": "CAPITAUX PROPRES ASSIMILÉS",
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "PROVISIONS RÉGLEMENTAIRES",
+      "type": "poste",
+      "rubrique": "CAPITAUX PROPRES ASSIMILÉS",
+      "montant_net_N": 2147840.93,
+      "montant_net_N1": 2566970.38
+    },
+    {
+      "poste": "DETTES DE FINANCEMENT",
+      "type": "rubrique",
+      "rubrique": null,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "EMPRUNTS OBLIGATOIRES",
+      "type": "poste",
+      "rubrique": "DETTES DE FINANCEMENT",
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "AUTRES DETTES DE FINANCEMENT",
+      "type": "poste",
+      "rubrique": "DETTES DE FINANCEMENT",
+      "montant_net_N": 2147840.93,
+      "montant_net_N1": 2566970.38
+    },
+    {
+      "poste": "PROVISIONS DURABLES POUR RISQUES ET CHARGES",
+      "type": "rubrique",
+      "rubrique": null,
+      "montant_net_N": 139434.00,
+      "montant_net_N1": 139434.00
+    },
+    {
+      "poste": "PROVISIONS POUR CHARGE",
+      "type": "poste",
+      "rubrique": "PROVISIONS DURABLES POUR RISQUES ET CHARGES",
+      "montant_net_N": 139434.00,
+      "montant_net_N1": 139434.00
+    },
+    {
+      "poste": "ECART DE CONVERSION - PASSIF",
+      "type": "rubrique",
+      "rubrique": null,
+      "montant_net_N": 11592756.77,
+      "montant_net_N1": 11538218.11
+    },
+    {
+      "poste": "DETTES DU PASSIF CIRCULANT",
+      "type": "rubrique",
+      "rubrique": null,
+      "montant_net_N": 8749130.96,
+      "montant_net_N1": 9714581.11
+    },
+    {
+      "poste": "FOURNISSEURS ET COMPTES RETACHÉS",
+      "type": "poste",
+      "rubrique": "DETTES DU PASSIF CIRCULANT",
+      "montant_net_N": 984100.00,
+      "montant_net_N1": 68000.50
+    },
+    {
+      "poste": "CLIENTS CRÉDITEURS, AVANCES ET ACCOMPTES",
+      "type": "poste",
+      "rubrique": "DETTES DU PASSIF CIRCULANT",
+      "montant_net_N": 984100.00,
+      "montant_net_N1": 68000.50
+    },
+    {
+      "poste": "PERSONNEL – CRÉDITEUR",
+      "type": "poste",
+      "rubrique": "DETTES DU PASSIF CIRCULANT",
+      "montant_net_N": 6069.00,
+      "montant_net_N1": 49712.73
+    },
+    {
+      "poste": "ORGANISME SOCIAL",
+      "type": "poste",
+      "rubrique": "DETTES DU PASSIF CIRCULANT",
+      "montant_net_N": 28594.50,
+      "montant_net_N1": 16293.98
+    },
+    {
+      "poste": "ETAT – CRÉDITEUR",
+      "type": "poste",
+      "rubrique": "DETTES DU PASSIF CIRCULANT",
+      "montant_net_N": 2771.87,
+      "montant_net_N1": 10437.94
+    },
+    {
+      "poste": "COMPTES ADJUDICATIÉS CRÉDITEURS",
+      "type": "poste",
+      "rubrique": "DETTES DU PASSIF CIRCULANT",
+      "montant_net_N": 21197.91,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "AUTRES CRÉDITEURS",
+      "type": "poste",
+      "rubrique": "DETTES DU PASSIF CIRCULANT",
+      "montant_net_N": 98104.60,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "VISIONS DE CONVERSION - PASSIF",
+      "type": "rubrique",
+      "rubrique": null,
+      "montant_net_N": 127189.79,
+      "montant_net_N1": 127189.79
+    },
+    {
+      "poste": "TOTAL (1 A (A) + (B) + (C) + (D) + (E))",
+      "type": "total",
+      "rubrique": null,
+      "montant_net_N": 11592756.77,
+      "montant_net_N1": 11538218.11
+    },
+    {
+      "poste": "CREDITRESSE",
+      "type": "total",
+      "rubrique": null,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "TOTAL GENERAL (1)",
+      "type": "total",
+      "rubrique": null,
+      "montant_net_N": 11592756.77,
+      "montant_net_N1": 11538218.11
+    }
+  ]
+}
+```

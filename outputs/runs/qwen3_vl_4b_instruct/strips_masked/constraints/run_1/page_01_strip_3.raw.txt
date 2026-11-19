@@ -1,0 +1,61 @@
+{
+  "nature": "actif",
+  "exercice_clos": "31/12/2024",
+  "unite": null,
+  "lignes": [
+    {
+      "poste": "TRESORERIE - ACTIF",
+      "type": "rubrique",
+      "rubrique": null,
+      "brut_N": 1841433.36,
+      "amort_prov_N": null,
+      "montant_net_N": 1841433.36,
+      "montant_net_N1": 1763957.71
+    },
+    {
+      "poste": "* Chèques et valeurs à encaisser",
+      "type": "poste",
+      "rubrique": "TRESORERIE - ACTIF",
+      "brut_N": 1747266.28,
+      "amort_prov_N": null,
+      "montant_net_N": 1747266.28,
+      "montant_net_N1": 1321826.25
+    },
+    {
+      "poste": "* Banques, T.G. et C.P. débiteurs",
+      "type": "poste",
+      "rubrique": "TRESORERIE - ACTIF",
+      "brut_N": 1747266.28,
+      "amort_prov_N": null,
+      "montant_net_N": 1747266.28,
+      "montant_net_N1": 1321826.25
+    },
+    {
+      "poste": "* Caisses, règ de'avances et accréditifs",
+      "type": "poste",
+      "rubrique": "TRESORERIE - ACTIF",
+      "brut_N": 94167.08,
+      "amort_prov_N": null,
+      "montant_net_N": 94167.08,
+      "montant_net_N1": 442131.46
+    },
+    {
+      "poste": "TOTAL III",
+      "type": "total",
+      "rubrique": "TRESORERIE - ACTIF",
+      "brut_N": 1841433.36,
+      "amort_prov_N": null,
+      "montant_net_N": 1841433.36,
+      "montant_net_N1": 1763957.71
+    },
+    {
+      "poste": "TOTAL I+II+III",
+      "type": "total",
+      "rubrique": null,
+      "brut_N": 23758226.56,
+      "amort_prov_N": 3055930.09,
+      "montant_net_N": 20702296.47,
+      "montant_net_N1": 21253217.96
+    }
+  ]
+}

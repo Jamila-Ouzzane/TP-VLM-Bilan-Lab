@@ -1,0 +1,3 @@
+[   1329s] qwen3-vl:8b constraints  run 1: acc=0.000 (0/112) strict=False schema=False checks ok/ecart/indet=0/0/2 lat=1329.0s 
+   ollama ps: [{'name': 'qwen3-vl:8b', 'size_gb': 6.49, 'vram_gb': 3.44, 'gpu_share': 0.531, 'context': 9216}]
+[   2684s] qwen3-vl:8b schema       run 1: acc=0.000 (0/112) strict=False schema=False checks ok/ecart/indet=0/0/2 lat=1354.6s 

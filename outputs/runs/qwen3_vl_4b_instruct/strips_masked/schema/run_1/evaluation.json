@@ -1,0 +1,106 @@
+{
+  "exactitude": 0.9821,
+  "cellules_ok": 110,
+  "cellules_total": 112,
+  "exactitude_globale": 0.9676,
+  "toutes_cellules_ok": 269,
+  "toutes_cellules": 278,
+  "inventes": 7,
+  "lignes_trouvees": 90,
+  "lignes_ref": 90,
+  "types_erreurs": {
+    "invente": 7,
+    "manquant": 2
+  },
+  "pages": [
+    {
+      "nature": "actif",
+      "cellules_ok": 68,
+      "cellules_total": 68,
+      "toutes_cellules_ok": 193,
+      "toutes_cellules": 196,
+      "lignes_trouvees": 49,
+      "lignes_ref": 49,
+      "lignes_extraites": 49,
+      "date_ok": true,
+      "erreurs": [
+        {
+          "ligne": "Chèques et valeurs à encaisser",
+          "col": "brut_N",
+          "ref": null,
+          "pred": "1747266.28",
+          "type": "invente"
+        },
+        {
+          "ligne": "Chèques et valeurs à encaisser",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "1747266.28",
+          "type": "invente"
+        },
+        {
+          "ligne": "Chèques et valeurs à encaisser",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "1321826.25",
+          "type": "invente"
+        }
+      ]
+    },
+    {
+      "nature": "passif",
+      "cellules_ok": 42,
+      "cellules_total": 44,
+      "toutes_cellules_ok": 76,
+      "toutes_cellules": 82,
+      "lignes_trouvees": 41,
+      "lignes_ref": 41,
+      "lignes_extraites": 41,
+      "date_ok": true,
+      "erreurs": [
+        {
+          "ligne": "Emprunts obligataires",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "2147840.93",
+          "type": "invente"
+        },
+        {
+          "ligne": "Emprunts obligataires",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "2566970.38",
+          "type": "invente"
+        },
+        {
+          "ligne": "Autres dettes de financement",
+          "col": "montant_net_N",
+          "ref": "2147840.93",
+          "pred": null,
+          "type": "manquant"
+        },
+        {
+          "ligne": "Autres dettes de financement",
+          "col": "montant_net_N1",
+          "ref": "2566970.38",
+          "pred": null,
+          "type": "manquant"
+        },
+        {
+          "ligne": "Crédit de trésorerie",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "418.74",
+          "type": "invente"
+        },
+        {
+          "ligne": "Crédit de trésorerie",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "418.74",
+          "type": "invente"
+        }
+      ]
+    }
+  ]
+}

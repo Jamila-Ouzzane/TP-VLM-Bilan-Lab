@@ -1,0 +1,8 @@
+[    200s] qwen3-vl:4b-instruct baseline     run 1: acc=0.188 (21/112) strict=True schema=True checks ok/ecart/indet=94/13/0 lat=199.0s 
+   ollama ps: [{'name': 'qwen3-vl:4b-instruct', 'size_gb': 4.33, 'vram_gb': 3.69, 'gpu_share': 0.853, 'context': 9216}]
+[    384s] qwen3-vl:4b-instruct role         run 1: acc=0.188 (21/112) strict=True schema=True checks ok/ecart/indet=88/19/0 lat=183.2s 
+[    594s] qwen3-vl:4b-instruct constraints  run 1: acc=0.786 (88/112) strict=True schema=True checks ok/ecart/indet=68/4/0 lat=209.4s 
+[    799s] qwen3-vl:4b-instruct fewshot      run 1: acc=0.786 (88/112) strict=True schema=True checks ok/ecart/indet=68/4/0 lat=204.0s 
+[   1003s] qwen3-vl:4b-instruct json_mode    run 1: acc=0.804 (90/112) strict=True schema=True checks ok/ecart/indet=70/2/0 lat=204.0s 
+[   1213s] qwen3-vl:4b-instruct schema       run 1: acc=0.804 (90/112) strict=True schema=True checks ok/ecart/indet=68/4/0 lat=208.8s 
+[   1395s] qwen3-vl:4b-instruct baseline     run 2: acc=0.188 (21/112) strict=True schema=True checks ok/ecart/indet=94/13/0 lat=181.9s 

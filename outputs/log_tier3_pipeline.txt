@@ -1,0 +1,12 @@
+﻿== qwen3-vl:4b-instruct constraints masked
+bilan_group_9.pdf: 387s  controles={'ok': 68, 'ecart': 4, 'indetermine': 0, 'equilibre_N': 'ok', 'equilibre_N1': 'ok'}  a_relire=True -> bilan_group_9__qwen3-vl_4b-instruct__masked.json
+   avant_correction  montants=0.786 globale=0.860 ecarts=4
+   apres_correction  montants=0.786 globale=0.860 ecarts=4
+== qwen3-vl:4b-instruct constraints degraded
+bilan_group_9.pdf: 383s  controles={'ok': 70, 'ecart': 7, 'indetermine': 0, 'equilibre_N': 'ok', 'equilibre_N1': 'ok'}  a_relire=True -> bilan_group_9__qwen3-vl_4b-instruct__degraded.json
+   avant_correction  montants=0.857 globale=0.856 ecarts=7
+   apres_correction  montants=0.857 globale=0.856 ecarts=7
+== gemini constraints masked
+bilan_group_9.pdf: 46s  controles={'ok': 72, 'ecart': 0, 'indetermine': 0, 'equilibre_N': 'ok', 'equilibre_N1': 'ok'}  a_relire=False -> bilan_group_9__gemini-3.1-flash-lite__masked.json
+   avant_correction  montants=1.000 globale=1.000 ecarts=0
+   apres_correction  montants=1.000 globale=1.000 ecarts=0

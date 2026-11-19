@@ -1,0 +1,1208 @@
+{
+  "exactitude": 0.4643,
+  "cellules_ok": 52,
+  "cellules_total": 112,
+  "exactitude_globale": 0.1871,
+  "toutes_cellules_ok": 52,
+  "toutes_cellules": 278,
+  "inventes": 106,
+  "lignes_trouvees": 67,
+  "lignes_ref": 90,
+  "types_erreurs": {
+    "chiffres": 19,
+    "absent_ligne": 18,
+    "decalage_ligne": 21,
+    "invente": 106,
+    "decalage_col": 2
+  },
+  "pages": [
+    {
+      "nature": "actif",
+      "cellules_ok": 29,
+      "cellules_total": 68,
+      "toutes_cellules_ok": 29,
+      "toutes_cellules": 196,
+      "lignes_trouvees": 33,
+      "lignes_ref": 49,
+      "lignes_extraites": 33,
+      "date_ok": true,
+      "erreurs": [
+        {
+          "ligne": "IMMOBILISATIONS EN NON-VALEURS",
+          "col": "amort_prov_N",
+          "ref": "224560.25",
+          "pred": "224562.25",
+          "type": "chiffres"
+        },
+        {
+          "ligne": "Frais préliminaires",
+          "col": "brut_N",
+          "ref": "8206.00",
+          "pred": null,
+          "type": "absent_ligne"
+        },
+        {
+          "ligne": "Frais préliminaires",
+          "col": "amort_prov_N",
+          "ref": "8206.00",
+          "pred": null,
+          "type": "absent_ligne"
+        },
+        {
+          "ligne": "Charges à répartir sur plusieurs exercices",
+          "col": "brut_N",
+          "ref": "218598.00",
+          "pred": "8206.00",
+          "type": "decalage_ligne"
+        },
+        {
+          "ligne": "Charges à répartir sur plusieurs exercices",
+          "col": "amort_prov_N",
+          "ref": "216354.25",
+          "pred": "8206.00",
+          "type": "decalage_ligne"
+        },
+        {
+          "ligne": "Primes de remboursement des obligations",
+          "col": "brut_N",
+          "ref": null,
+          "pred": "218598.00",
+          "type": "invente"
+        },
+        {
+          "ligne": "Primes de remboursement des obligations",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "216354.25",
+          "type": "invente"
+        },
+        {
+          "ligne": "Primes de remboursement des obligations",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "2243.75",
+          "type": "invente"
+        },
+        {
+          "ligne": "Primes de remboursement des obligations",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "2243.75",
+          "type": "invente"
+        },
+        {
+          "ligne": "IMMOBILISATIONS INCORPORELLES",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "2243.75",
+          "type": "invente"
+        },
+        {
+          "ligne": "IMMOBILISATIONS INCORPORELLES",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "2243.75",
+          "type": "invente"
+        },
+        {
+          "ligne": "Brevets, marques , droits et valeurs similaires",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "2243.75",
+          "type": "invente"
+        },
+        {
+          "ligne": "Brevets, marques , droits et valeurs similaires",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "2243.75",
+          "type": "invente"
+        },
+        {
+          "ligne": "Fonds commercial",
+          "col": "brut_N",
+          "ref": null,
+          "pred": "15600.00",
+          "type": "invente"
+        },
+        {
+          "ligne": "Fonds commercial",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "15600.00",
+          "type": "invente"
+        },
+        {
+          "ligne": "Fonds commercial",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "2243.75",
+          "type": "invente"
+        },
+        {
+          "ligne": "Fonds commercial",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "2243.75",
+          "type": "invente"
+        },
+        {
+          "ligne": "Autres immobilisations incorporelles",
+          "col": "brut_N",
+          "ref": null,
+          "pred": "362400.00",
+          "type": "invente"
+        },
+        {
+          "ligne": "Autres immobilisations incorporelles",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "2815769.84",
+          "type": "invente"
+        },
+        {
+          "ligne": "Autres immobilisations incorporelles",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "546830.61",
+          "type": "invente"
+        },
+        {
+          "ligne": "Autres immobilisations incorporelles",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "663066.38",
+          "type": "invente"
+        },
+        {
+          "ligne": "IMMOBILISATIONS CORPORELLES",
+          "col": "brut_N",
+          "ref": "3362600.45",
+          "pred": "3262190.66",
+          "type": "chiffres"
+        },
+        {
+          "ligne": "IMMOBILISATIONS CORPORELLES",
+          "col": "amort_prov_N",
+          "ref": "2815769.84",
+          "pred": "1978700.24",
+          "type": "decalage_ligne"
+        },
+        {
+          "ligne": "IMMOBILISATIONS CORPORELLES",
+          "col": "montant_net_N",
+          "ref": "546830.61",
+          "pred": "497501.42",
+          "type": "decalage_ligne"
+        },
+        {
+          "ligne": "IMMOBILISATIONS CORPORELLES",
+          "col": "montant_net_N1",
+          "ref": "666036.68",
+          "pred": "614626.42",
+          "type": "decalage_ligne"
+        },
+        {
+          "ligne": "Constructions",
+          "col": "brut_N",
+          "ref": "2476201.66",
+          "pred": "2472201.66",
+          "type": "chiffres"
+        },
+        {
+          "ligne": "Constructions",
+          "col": "amort_prov_N",
+          "ref": "1978700.24",
+          "pred": "231187.60",
+          "type": "chiffres"
+        },
+        {
+          "ligne": "Constructions",
+          "col": "montant_net_N",
+          "ref": "497501.42",
+          "pred": "231187.60",
+          "type": "chiffres"
+        },
+        {
+          "ligne": "Constructions",
+          "col": "montant_net_N1",
+          "ref": "614626.42",
+          "pred": "231187.60",
+          "type": "chiffres"
+        },
+        {
+          "ligne": "Installations techniques, matériel et outillage",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "231187.60",
+          "type": "invente"
+        },
+        {
+          "ligne": "Installations techniques, matériel et outillage",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "231187.60",
+          "type": "invente"
+        },
+        {
+          "ligne": "Matériel de transport",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "264429.36",
+          "type": "invente"
+        },
+        {
+          "ligne": "Matériel de transport",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "51410.26",
+          "type": "invente"
+        },
+        {
+          "ligne": "Autres immobilisations corporelles",
+          "col": "brut_N",
+          "ref": null,
+          "pred": "360404.45",
+          "type": "invente"
+        },
+        {
+          "ligne": "Autres immobilisations corporelles",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "3055930.09",
+          "type": "invente"
+        },
+        {
+          "ligne": "Autres immobilisations corporelles",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "549074.36",
+          "type": "invente"
+        },
+        {
+          "ligne": "Autres immobilisations corporelles",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "668280.43",
+          "type": "invente"
+        },
+        {
+          "ligne": "ECART DE CONVERSION - ACTIF",
+          "col": "brut_N",
+          "ref": null,
+          "pred": "3605004.45",
+          "type": "invente"
+        },
+        {
+          "ligne": "ECART DE CONVERSION - ACTIF",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "3055930.09",
+          "type": "invente"
+        },
+        {
+          "ligne": "ECART DE CONVERSION - ACTIF",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "549074.36",
+          "type": "invente"
+        },
+        {
+          "ligne": "ECART DE CONVERSION - ACTIF",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "668280.43",
+          "type": "invente"
+        },
+        {
+          "ligne": "Diminution des créances immobilisées",
+          "col": "brut_N",
+          "ref": null,
+          "pred": "551457.34",
+          "type": "invente"
+        },
+        {
+          "ligne": "Diminution des créances immobilisées",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "551457.34",
+          "type": "invente"
+        },
+        {
+          "ligne": "Diminution des créances immobilisées",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "264429.36",
+          "type": "invente"
+        },
+        {
+          "ligne": "Diminution des créances immobilisées",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "51410.26",
+          "type": "invente"
+        },
+        {
+          "ligne": "Augmentation des dettes de financement",
+          "col": "brut_N",
+          "ref": null,
+          "pred": "311788.75",
+          "type": "invente"
+        },
+        {
+          "ligne": "Augmentation des dettes de financement",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "18311788.75",
+          "type": "invente"
+        },
+        {
+          "ligne": "Augmentation des dettes de financement",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "18820979.82",
+          "type": "invente"
+        },
+        {
+          "ligne": "Augmentation des dettes de financement",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "18820979.82",
+          "type": "invente"
+        },
+        {
+          "ligne": "TOTAL I",
+          "col": "brut_N",
+          "ref": "3605004.45",
+          "pred": null,
+          "type": "absent_ligne"
+        },
+        {
+          "ligne": "TOTAL I",
+          "col": "amort_prov_N",
+          "ref": "3055930.09",
+          "pred": null,
+          "type": "absent_ligne"
+        },
+        {
+          "ligne": "TOTAL I",
+          "col": "montant_net_N",
+          "ref": "549074.36",
+          "pred": null,
+          "type": "absent_ligne"
+        },
+        {
+          "ligne": "TOTAL I",
+          "col": "montant_net_N1",
+          "ref": "668280.43",
+          "pred": null,
+          "type": "absent_ligne"
+        },
+        {
+          "ligne": "Marchandises",
+          "col": "brut_N",
+          "ref": null,
+          "pred": "1619.34",
+          "type": "invente"
+        },
+        {
+          "ligne": "Marchandises",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "1619.34",
+          "type": "invente"
+        },
+        {
+          "ligne": "Marchandises",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "1619.34",
+          "type": "invente"
+        },
+        {
+          "ligne": "Marchandises",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "1619.34",
+          "type": "invente"
+        },
+        {
+          "ligne": "Matières et fournitures consommables",
+          "col": "brut_N",
+          "ref": null,
+          "pred": "1619.34",
+          "type": "invente"
+        },
+        {
+          "ligne": "Matières et fournitures consommables",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "1619.34",
+          "type": "invente"
+        },
+        {
+          "ligne": "Matières et fournitures consommables",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "1619.34",
+          "type": "invente"
+        },
+        {
+          "ligne": "Matières et fournitures consommables",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "1619.34",
+          "type": "invente"
+        },
+        {
+          "ligne": "Produits en cours",
+          "col": "brut_N",
+          "ref": null,
+          "pred": "1619.34",
+          "type": "invente"
+        },
+        {
+          "ligne": "Produits en cours",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "1619.34",
+          "type": "invente"
+        },
+        {
+          "ligne": "Produits en cours",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "1619.34",
+          "type": "invente"
+        },
+        {
+          "ligne": "Produits en cours",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "1619.34",
+          "type": "invente"
+        },
+        {
+          "ligne": "Produits finis",
+          "col": "brut_N",
+          "ref": null,
+          "pred": "1619.34",
+          "type": "invente"
+        },
+        {
+          "ligne": "Produits finis",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "1619.34",
+          "type": "invente"
+        },
+        {
+          "ligne": "Produits finis",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "1619.34",
+          "type": "invente"
+        },
+        {
+          "ligne": "Produits finis",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "1619.34",
+          "type": "invente"
+        },
+        {
+          "ligne": "CREANCES DE L'ACTIF CIRCULANT",
+          "col": "brut_N",
+          "ref": "18311788.75",
+          "pred": "3131788.75",
+          "type": "chiffres"
+        },
+        {
+          "ligne": "CREANCES DE L'ACTIF CIRCULANT",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "18311788.75",
+          "type": "invente"
+        },
+        {
+          "ligne": "CREANCES DE L'ACTIF CIRCULANT",
+          "col": "montant_net_N",
+          "ref": "18311788.75",
+          "pred": "18820979.82",
+          "type": "decalage_col"
+        },
+        {
+          "ligne": "Fournisseurs débiteurs, avances et acomptes",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "1619.34",
+          "type": "invente"
+        },
+        {
+          "ligne": "Clients et comptes rattachés",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "18300692.45",
+          "type": "invente"
+        },
+        {
+          "ligne": "Clients et comptes rattachés",
+          "col": "montant_net_N",
+          "ref": "18300692.45",
+          "pred": "796.00",
+          "type": "chiffres"
+        },
+        {
+          "ligne": "Clients et comptes rattachés",
+          "col": "montant_net_N1",
+          "ref": "18556410.52",
+          "pred": "796.00",
+          "type": "chiffres"
+        },
+        {
+          "ligne": "Personnel - débiteur",
+          "col": "brut_N",
+          "ref": "7.96",
+          "pred": "9469.00",
+          "type": "decalage_ligne"
+        },
+        {
+          "ligne": "Personnel - débiteur",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "9469.00",
+          "type": "invente"
+        },
+        {
+          "ligne": "Personnel - débiteur",
+          "col": "montant_net_N",
+          "ref": "7.96",
+          "pred": "796.00",
+          "type": "chiffres"
+        },
+        {
+          "ligne": "Personnel - débiteur",
+          "col": "montant_net_N1",
+          "ref": "7.96",
+          "pred": "796.00",
+          "type": "chiffres"
+        },
+        {
+          "ligne": "Etat - débiteur",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "9469.00",
+          "type": "invente"
+        },
+        {
+          "ligne": "Etat - débiteur",
+          "col": "montant_net_N",
+          "ref": "9469.00",
+          "pred": "796.00",
+          "type": "chiffres"
+        },
+        {
+          "ligne": "Etat - débiteur",
+          "col": "montant_net_N1",
+          "ref": "262942.00",
+          "pred": "796.00",
+          "type": "chiffres"
+        },
+        {
+          "ligne": "Comptes d'associés - débiteur",
+          "col": "brut_N",
+          "ref": null,
+          "pred": "9469.00",
+          "type": "invente"
+        },
+        {
+          "ligne": "Comptes d'associés - débiteur",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "9469.00",
+          "type": "invente"
+        },
+        {
+          "ligne": "Comptes d'associés - débiteur",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "796.00",
+          "type": "invente"
+        },
+        {
+          "ligne": "Comptes d'associés - débiteur",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "796.00",
+          "type": "invente"
+        },
+        {
+          "ligne": "Autres débiteurs",
+          "col": "brut_N",
+          "ref": null,
+          "pred": "9469.00",
+          "type": "invente"
+        },
+        {
+          "ligne": "Autres débiteurs",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "9469.00",
+          "type": "invente"
+        },
+        {
+          "ligne": "Autres débiteurs",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "796.00",
+          "type": "invente"
+        },
+        {
+          "ligne": "Autres débiteurs",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "796.00",
+          "type": "invente"
+        },
+        {
+          "ligne": "Comptes de régularisations - actif",
+          "col": "brut_N",
+          "ref": null,
+          "pred": "9469.00",
+          "type": "invente"
+        },
+        {
+          "ligne": "Comptes de régularisations - actif",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "9469.00",
+          "type": "invente"
+        },
+        {
+          "ligne": "Comptes de régularisations - actif",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "796.00",
+          "type": "invente"
+        },
+        {
+          "ligne": "Comptes de régularisations - actif",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "796.00",
+          "type": "invente"
+        },
+        {
+          "ligne": "TITRES ET VALEURS DE PLACEMENT",
+          "col": "brut_N",
+          "ref": null,
+          "pred": "1742266.28",
+          "type": "invente"
+        },
+        {
+          "ligne": "TITRES ET VALEURS DE PLACEMENT",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "1742266.28",
+          "type": "invente"
+        },
+        {
+          "ligne": "TITRES ET VALEURS DE PLACEMENT",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "1321826.25",
+          "type": "invente"
+        },
+        {
+          "ligne": "TITRES ET VALEURS DE PLACEMENT",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "1321826.25",
+          "type": "invente"
+        },
+        {
+          "ligne": "TOTAL II",
+          "col": "brut_N",
+          "ref": "18311788.75",
+          "pred": null,
+          "type": "absent_ligne"
+        },
+        {
+          "ligne": "TOTAL II",
+          "col": "montant_net_N",
+          "ref": "18311788.75",
+          "pred": null,
+          "type": "absent_ligne"
+        },
+        {
+          "ligne": "TOTAL II",
+          "col": "montant_net_N1",
+          "ref": "18820979.82",
+          "pred": null,
+          "type": "absent_ligne"
+        },
+        {
+          "ligne": "TRESORERIE - ACTIF",
+          "col": "brut_N",
+          "ref": "1841433.36",
+          "pred": null,
+          "type": "absent_ligne"
+        },
+        {
+          "ligne": "TRESORERIE - ACTIF",
+          "col": "montant_net_N",
+          "ref": "1841433.36",
+          "pred": null,
+          "type": "absent_ligne"
+        },
+        {
+          "ligne": "TRESORERIE - ACTIF",
+          "col": "montant_net_N1",
+          "ref": "1763957.71",
+          "pred": null,
+          "type": "absent_ligne"
+        },
+        {
+          "ligne": "Banques, T.G. et C.P. débiteurs",
+          "col": "brut_N",
+          "ref": "1747266.28",
+          "pred": "94167.08",
+          "type": "decalage_ligne"
+        },
+        {
+          "ligne": "Banques, T.G. et C.P. débiteurs",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "94167.08",
+          "type": "invente"
+        },
+        {
+          "ligne": "Banques, T.G. et C.P. débiteurs",
+          "col": "montant_net_N",
+          "ref": "1747266.28",
+          "pred": "442131.46",
+          "type": "chiffres"
+        },
+        {
+          "ligne": "Banques, T.G. et C.P. débiteurs",
+          "col": "montant_net_N1",
+          "ref": "1321826.25",
+          "pred": "442131.46",
+          "type": "decalage_ligne"
+        },
+        {
+          "ligne": "Caisses, régie d'avances et accréditifs",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "94167.08",
+          "type": "invente"
+        },
+        {
+          "ligne": "Caisses, régie d'avances et accréditifs",
+          "col": "montant_net_N",
+          "ref": "94167.08",
+          "pred": "442131.46",
+          "type": "decalage_col"
+        },
+        {
+          "ligne": "TOTAL III",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "1841433.36",
+          "type": "invente"
+        },
+        {
+          "ligne": "TOTAL III",
+          "col": "montant_net_N",
+          "ref": "1841433.36",
+          "pred": "1321826.25",
+          "type": "chiffres"
+        },
+        {
+          "ligne": "TOTAL III",
+          "col": "montant_net_N1",
+          "ref": "1763957.71",
+          "pred": "1321826.25",
+          "type": "decalage_ligne"
+        },
+        {
+          "ligne": "TOTAL I+II+III",
+          "col": "montant_net_N",
+          "ref": "20702296.47",
+          "pred": "20702296.46",
+          "type": "chiffres"
+        }
+      ]
+    },
+    {
+      "nature": "passif",
+      "cellules_ok": 23,
+      "cellules_total": 44,
+      "toutes_cellules_ok": 23,
+      "toutes_cellules": 82,
+      "lignes_trouvees": 34,
+      "lignes_ref": 41,
+      "lignes_extraites": 35,
+      "date_ok": false,
+      "erreurs": [
+        {
+          "ligne": "CAPITAUX PROPRES",
+          "col": "montant_net_N",
+          "ref": "9665481.84",
+          "pred": null,
+          "type": "absent_ligne"
+        },
+        {
+          "ligne": "CAPITAUX PROPRES",
+          "col": "montant_net_N1",
+          "ref": "8831813.73",
+          "pred": null,
+          "type": "absent_ligne"
+        },
+        {
+          "ligne": "Capital social ou personnel (1)",
+          "col": "montant_net_N",
+          "ref": "500000.00",
+          "pred": "9665481.84",
+          "type": "decalage_ligne"
+        },
+        {
+          "ligne": "Capital social ou personnel (1)",
+          "col": "montant_net_N1",
+          "ref": "500000.00",
+          "pred": "8831813.73",
+          "type": "decalage_ligne"
+        },
+        {
+          "ligne": "Actionnaires, capital souscrit Non appelé",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "500000.00",
+          "type": "invente"
+        },
+        {
+          "ligne": "Actionnaires, capital souscrit Non appelé",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "500000.00",
+          "type": "invente"
+        },
+        {
+          "ligne": "Primes d'émission, de fusion et d'apport",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "10000.00",
+          "type": "invente"
+        },
+        {
+          "ligne": "Primes d'émission, de fusion et d'apport",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "10000.00",
+          "type": "invente"
+        },
+        {
+          "ligne": "Ecart de réévaluation",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "10000.00",
+          "type": "invente"
+        },
+        {
+          "ligne": "Ecart de réévaluation",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "10000.00",
+          "type": "invente"
+        },
+        {
+          "ligne": "Autres réserves",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "-20171.22",
+          "type": "invente"
+        },
+        {
+          "ligne": "Autres réserves",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "-20171.22",
+          "type": "invente"
+        },
+        {
+          "ligne": "Report à nouveau (2)",
+          "col": "montant_net_N",
+          "ref": "-20171.22",
+          "pred": "8341984.95",
+          "type": "decalage_ligne"
+        },
+        {
+          "ligne": "Report à nouveau (2)",
+          "col": "montant_net_N1",
+          "ref": "-20171.22",
+          "pred": "7882724.80",
+          "type": "decalage_ligne"
+        },
+        {
+          "ligne": "Résultat nets en instance d'affectation (2)",
+          "col": "montant_net_N",
+          "ref": "8341984.95",
+          "pred": "833668.11",
+          "type": "decalage_ligne"
+        },
+        {
+          "ligne": "Résultat nets en instance d'affectation (2)",
+          "col": "montant_net_N1",
+          "ref": "7882724.80",
+          "pred": "459260.15",
+          "type": "decalage_ligne"
+        },
+        {
+          "ligne": "CAPITAUX PROPRES ASSIMILES",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "833668.11",
+          "type": "invente"
+        },
+        {
+          "ligne": "CAPITAUX PROPRES ASSIMILES",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "459260.15",
+          "type": "invente"
+        },
+        {
+          "ligne": "Subvention d'investissement",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "2147840.93",
+          "type": "invente"
+        },
+        {
+          "ligne": "Subvention d'investissement",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "2566970.38",
+          "type": "invente"
+        },
+        {
+          "ligne": "Emprunts obligataires",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "2147840.93",
+          "type": "invente"
+        },
+        {
+          "ligne": "Emprunts obligataires",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "2566970.38",
+          "type": "invente"
+        },
+        {
+          "ligne": "Provisions pour charge",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "139434.00",
+          "type": "invente"
+        },
+        {
+          "ligne": "Provisions pour charge",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "139434.00",
+          "type": "invente"
+        },
+        {
+          "ligne": "ECART DE CONVERSION - PASSIF",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "11952756.77",
+          "type": "invente"
+        },
+        {
+          "ligne": "ECART DE CONVERSION - PASSIF",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "11538218.11",
+          "type": "invente"
+        },
+        {
+          "ligne": "Augmentation des créances immobilisées",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "8749120.96",
+          "type": "invente"
+        },
+        {
+          "ligne": "Augmentation des créances immobilisées",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "9714581.11",
+          "type": "invente"
+        },
+        {
+          "ligne": "Diminution des dettes de financement",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "98041.80",
+          "type": "invente"
+        },
+        {
+          "ligne": "Diminution des dettes de financement",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "66800.50",
+          "type": "invente"
+        },
+        {
+          "ligne": "TOTAL I ( A+B+C+D+E )",
+          "col": "montant_net_N",
+          "ref": "11952756.77",
+          "pred": null,
+          "type": "absent_ligne"
+        },
+        {
+          "ligne": "TOTAL I ( A+B+C+D+E )",
+          "col": "montant_net_N1",
+          "ref": "11538218.11",
+          "pred": null,
+          "type": "absent_ligne"
+        },
+        {
+          "ligne": "DETTES DU PASSIF CIRCULANT",
+          "col": "montant_net_N",
+          "ref": "8749120.96",
+          "pred": null,
+          "type": "absent_ligne"
+        },
+        {
+          "ligne": "DETTES DU PASSIF CIRCULANT",
+          "col": "montant_net_N1",
+          "ref": "9714581.11",
+          "pred": null,
+          "type": "absent_ligne"
+        },
+        {
+          "ligne": "Fournisseurs et comptes rattachés",
+          "col": "montant_net_N",
+          "ref": "98041.80",
+          "pred": "8749120.96",
+          "type": "decalage_ligne"
+        },
+        {
+          "ligne": "Fournisseurs et comptes rattachés",
+          "col": "montant_net_N1",
+          "ref": "66800.50",
+          "pred": "9714581.11",
+          "type": "decalage_ligne"
+        },
+        {
+          "ligne": "Clients créditeurs, avances et acomptes",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "6069.00",
+          "type": "invente"
+        },
+        {
+          "ligne": "Clients créditeurs, avances et acomptes",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "49847.72",
+          "type": "invente"
+        },
+        {
+          "ligne": "Personnel - créditeur",
+          "col": "montant_net_N",
+          "ref": "6069.00",
+          "pred": "28594.50",
+          "type": "decalage_ligne"
+        },
+        {
+          "ligne": "Personnel - créditeur",
+          "col": "montant_net_N1",
+          "ref": "49847.72",
+          "pred": "16423.98",
+          "type": "decalage_ligne"
+        },
+        {
+          "ligne": "Organisme sociaux",
+          "col": "montant_net_N",
+          "ref": "28594.50",
+          "pred": "229371.67",
+          "type": "decalage_ligne"
+        },
+        {
+          "ligne": "Organisme sociaux",
+          "col": "montant_net_N1",
+          "ref": "16423.98",
+          "pred": "233993.94",
+          "type": "chiffres"
+        },
+        {
+          "ligne": "Etat - Créditeur",
+          "col": "montant_net_N",
+          "ref": "229371.67",
+          "pred": "8387034.99",
+          "type": "chiffres"
+        },
+        {
+          "ligne": "Etat - Créditeur",
+          "col": "montant_net_N1",
+          "ref": "239993.94",
+          "pred": "9341514.97",
+          "type": "decalage_ligne"
+        },
+        {
+          "ligne": "Comptes d'associés créditeurs",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "8387034.99",
+          "type": "invente"
+        },
+        {
+          "ligne": "Comptes d'associés créditeurs",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "9341514.97",
+          "type": "invente"
+        },
+        {
+          "ligne": "Autres créanciers",
+          "col": "montant_net_N",
+          "ref": "8387043.99",
+          "pred": "8387034.99",
+          "type": "chiffres"
+        },
+        {
+          "ligne": "Crédits d'escomptes",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "418.74",
+          "type": "invente"
+        },
+        {
+          "ligne": "Crédits d'escomptes",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "418.74",
+          "type": "invente"
+        },
+        {
+          "ligne": "Crédit de trésorerie",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "418.74",
+          "type": "invente"
+        },
+        {
+          "ligne": "Crédit de trésorerie",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "418.74",
+          "type": "invente"
+        }
+      ]
+    }
+  ]
+}

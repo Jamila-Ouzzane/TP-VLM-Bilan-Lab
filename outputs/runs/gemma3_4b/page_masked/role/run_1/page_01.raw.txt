@@ -1,0 +1,74 @@
+```json
+{
+  "actif": {
+    "exercice_clos": "31/12/2024",
+    "unite": "MAD",
+    "lignes": [
+      {
+        "poste": "IMMOBILISATIONS EN NON-VALUES",
+        "type": "rubrique",
+        "rubrique": "Frais préliminaires",
+        "brut_N": 226 804.00,
+        "amort_prov_N": 224 560.25,
+        "montant_net_N": 2 243.75,
+        "montant_net_N1": 2 243.75
+      },
+      {
+        "poste": "IMMOBILISATIONS EN NON-VALUES",
+        "type": "rubrique",
+        "rubrique": "Charges à répartir sur plusieurs exercices",
+        "brut_N": 8 206.00,
+        "amort_prov_N": 8 206.00,
+        "montant_net_N": 2 243.75,
+        "montant_net_N1": 2 243.75
+      },
+      {
+        "poste": "IMMOBILISATIONS EN NON-VALUES",
+        "type": "rubrique",
+        "rubrique": "Primes de remboursement des obligations",
+        "brut_N": 218 598.00,
+        "amort_prov_N": 216 354.25,
+        "montant_net_N": 2 243.75,
+        "montant_net_N1": 2 243.75
+      },
+      {
+        "poste": "IMMOBILISATIONS INCORPORELLES",
+        "type": "rubrique",
+        "rubrique": "Immobilisations en recherche et développement",
+        "brut_N": 15 600.00,
+        "amort_prov_N": 15 600.00,
+        "montant_net_N": 0.00,
+        "montant_net_N1": 0.00
+      },
+      {
+        "poste": "IMMOBILISATIONS INCORPORELLES",
+        "type": "rubrique",
+        "rubrique": "Brevets, marques, droits et valeurs similaires",
+        "brut_N": 15 600.00,
+        "amort_prov_N": 15 600.00,
+        "montant_net_N": 0.00,
+        "montant_net_N1": 0.00
+      },
+      {
+        "poste": "IMMOBILISATIONS INCORPORELLES",
+        "type": "rubrique",
+        "rubrique": "Fonds commercial",
+        "brut_N": 0.00,
+        "amort_prov_N": 0.00,
+        "montant_net_N": 0.00,
+        "montant_net_N1": 0.00
+      },
+      {
+        "poste": "IMMOBILISATIONS INCORPORELLES",
+        "type": "rubrique",
+        "rubrique": "Autres immobilisations incorporelles",
+        "brut_N": 711 733.85,
+        "amort_prov_N": 262 424.66,
+        "montant_net_N": 51 410.26,
+        "montant_net_N1": 51 410.26
+      }
+    ],
+    "total": "3 605 045.00"
+  }
+}
+```

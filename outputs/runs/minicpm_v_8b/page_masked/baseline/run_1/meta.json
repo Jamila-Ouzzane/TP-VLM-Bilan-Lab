@@ -1,0 +1,53 @@
+{
+  "backend": "ollama",
+  "model": "minicpm-v:8b",
+  "variant": "baseline",
+  "run": 1,
+  "doc": "bilan_group_9",
+  "images": "masked",
+  "mode": "page",
+  "num_ctx": 9216,
+  "utc": "2026-11-17T19:30:36.222453+00:00",
+  "calls": [
+    {
+      "wall_s": 287.25,
+      "load_s": 15.89,
+      "prompt_eval_s": 4.97,
+      "eval_s": 266.17,
+      "input_tokens": 728,
+      "output_tokens": 3758,
+      "done_reason": "stop",
+      "image_size": [
+        1131,
+        1600
+      ],
+      "tag": "page_01",
+      "json_strict": true,
+      "json_ok": true,
+      "schema_ok": false,
+      "parse_error": null,
+      "schema_error": "132 validation errors for PageActif",
+      "n_lignes": 33
+    },
+    {
+      "wall_s": 149.03,
+      "load_s": 0.03,
+      "prompt_eval_s": 3.69,
+      "eval_s": 144.88,
+      "input_tokens": 706,
+      "output_tokens": 2103,
+      "done_reason": "stop",
+      "image_size": [
+        1131,
+        1600
+      ],
+      "tag": "page_02",
+      "json_strict": false,
+      "json_ok": false,
+      "schema_ok": false,
+      "parse_error": "invalid JSON: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)",
+      "schema_error": "not an object",
+      "n_lignes": 0
+    }
+  ]
+}

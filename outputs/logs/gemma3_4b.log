@@ -1,0 +1,7 @@
+[    191s] gemma3:4b baseline     run 1: acc=0.000 (0/112) strict=False schema=False checks ok/ecart/indet=0/0/2 lat=190.3s 
+   ollama ps: [{'name': 'gemma3:4b', 'size_gb': 2.68, 'vram_gb': 2.68, 'gpu_share': 1.0, 'context': 9216}]
+[    290s] gemma3:4b role         run 1: acc=0.000 (0/112) strict=False schema=False checks ok/ecart/indet=0/0/2 lat=99.0s 
+[    422s] gemma3:4b constraints  run 1: acc=0.000 (0/112) strict=False schema=False checks ok/ecart/indet=0/0/2 lat=131.6s 
+[    578s] gemma3:4b fewshot      run 1: acc=0.196 (22/112) strict=False schema=True checks ok/ecart/indet=11/32/6 lat=154.4s 
+[    662s] gemma3:4b json_mode    run 1: acc=0.134 (15/112) strict=True schema=True checks ok/ecart/indet=22/43/4 lat=82.8s 
+[    759s] gemma3:4b schema       run 1: acc=0.223 (25/112) strict=True schema=True checks ok/ecart/indet=21/41/0 lat=96.7s 

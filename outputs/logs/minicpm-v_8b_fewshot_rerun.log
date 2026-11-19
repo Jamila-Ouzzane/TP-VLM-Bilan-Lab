@@ -1,0 +1,2 @@
+[    572s] minicpm-v:8b fewshot      run 1: acc=0.143 (16/112) strict=False schema=False checks ok/ecart/indet=4/12/2 lat=571.2s 
+   ollama ps: [{'name': 'minicpm-v:8b', 'size_gb': 5.01, 'vram_gb': 3.24, 'gpu_share': 0.648, 'context': 9216}]

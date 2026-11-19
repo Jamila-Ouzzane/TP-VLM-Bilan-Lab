@@ -1,0 +1,6 @@
+﻿[    209s] qwen3-vl:4b-instruct constraints  run 1: acc=0.964 (108/112) strict=True schema=True checks ok/ecart/indet=70/3/0 lat=207.7s 
+   ollama ps: [{'name': 'qwen3-vl:4b-instruct', 'size_gb': 4.33, 'vram_gb': 3.69, 'gpu_share': 0.853, 'context': 9216}]
+[    413s] qwen3-vl:4b-instruct schema       run 1: acc=0.982 (110/112) strict=True schema=True checks ok/ecart/indet=68/5/0 lat=203.6s 
+[    202s] qwen3-vl:4b-instruct constraints  run 1: acc=0.857 (96/112) strict=True schema=True checks ok/ecart/indet=70/7/0 lat=200.6s 
+   ollama ps: [{'name': 'qwen3-vl:4b-instruct', 'size_gb': 4.33, 'vram_gb': 3.69, 'gpu_share': 0.853, 'context': 9216}]
+[    407s] qwen3-vl:4b-instruct schema       run 1: acc=0.875 (98/112) strict=True schema=True checks ok/ecart/indet=69/4/0 lat=204.5s 

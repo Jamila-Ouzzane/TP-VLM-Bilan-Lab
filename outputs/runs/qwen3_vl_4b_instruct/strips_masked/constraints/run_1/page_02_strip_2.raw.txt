@@ -1,0 +1,91 @@
+{
+  "nature": "passif",
+  "exercice_clos": "31/12/2024",
+  "unite": "F",
+  "lignes": [
+    {
+      "poste": "DETTE DU PASSIF CIRCULANT",
+      "type": "rubrique",
+      "rubrique": null,
+      "montant_net_N": 8749120.96,
+      "montant_net_N1": 9714581.11
+    },
+    {
+      "poste": "* Fournisseurs et comptes rattachés",
+      "type": "poste",
+      "rubrique": "DETTE DU PASSIF CIRCULANT",
+      "montant_net_N": 98041.80,
+      "montant_net_N1": 66800.50
+    },
+    {
+      "poste": "* Clients créditeurs, avances et acomptes",
+      "type": "poste",
+      "rubrique": "DETTE DU PASSIF CIRCULANT",
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "* Personnel - créditeur",
+      "type": "poste",
+      "rubrique": "DETTE DU PASSIF CIRCULANT",
+      "montant_net_N": 6069.00,
+      "montant_net_N1": 49847.72
+    },
+    {
+      "poste": "* Organisme sociaux",
+      "type": "poste",
+      "rubrique": "DETTE DU PASSIF CIRCULANT",
+      "montant_net_N": 28594.50,
+      "montant_net_N1": 16423.98
+    },
+    {
+      "poste": "* Etat - Créditeur",
+      "type": "poste",
+      "rubrique": "DETTE DU PASSIF CIRCULANT",
+      "montant_net_N": 229371.67,
+      "montant_net_N1": 239993.94
+    },
+    {
+      "poste": "* Comptes d'associés créditeurs",
+      "type": "poste",
+      "rubrique": "DETTE DU PASSIF CIRCULANT",
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "* Autres créanciers",
+      "type": "poste",
+      "rubrique": "DETTE DU PASSIF CIRCULANT",
+      "montant_net_N": 8387043.99,
+      "montant_net_N1": 9341514.97
+    },
+    {
+      "poste": "* Comptes de régularisations - passif",
+      "type": "poste",
+      "rubrique": "DETTE DU PASSIF CIRCULANT",
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "AUTRES PROVISIONS POUR RISQUES ET CHARGES",
+      "type": "rubrique",
+      "rubrique": null,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "ECARTS DE CONVERSION - PASSIF",
+      "type": "rubrique",
+      "rubrique": null,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "TOTAL II (F+G+H)",
+      "type": "total",
+      "rubrique": null,
+      "montant_net_N": 8749120.96,
+      "montant_net_N1": 9714581.11
+    }
+  ]
+}

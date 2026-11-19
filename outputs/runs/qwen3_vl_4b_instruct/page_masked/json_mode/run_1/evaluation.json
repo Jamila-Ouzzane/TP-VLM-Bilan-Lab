@@ -1,0 +1,303 @@
+{
+  "exactitude": 0.8036,
+  "cellules_ok": 90,
+  "cellules_total": 112,
+  "exactitude_globale": 0.8525,
+  "toutes_cellules_ok": 237,
+  "toutes_cellules": 278,
+  "inventes": 15,
+  "lignes_trouvees": 89,
+  "lignes_ref": 90,
+  "types_erreurs": {
+    "invente": 15,
+    "manquant": 13,
+    "decalage_ligne": 9
+  },
+  "pages": [
+    {
+      "nature": "actif",
+      "cellules_ok": 48,
+      "cellules_total": 68,
+      "toutes_cellules_ok": 161,
+      "toutes_cellules": 196,
+      "lignes_trouvees": 48,
+      "lignes_ref": 49,
+      "lignes_extraites": 48,
+      "date_ok": true,
+      "erreurs": [
+        {
+          "ligne": "Immobilisations en recherche et développement",
+          "col": "brut_N",
+          "ref": null,
+          "pred": "15600.00",
+          "type": "invente"
+        },
+        {
+          "ligne": "Immobilisations en recherche et développement",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "15600.00",
+          "type": "invente"
+        },
+        {
+          "ligne": "Brevets, marques , droits et valeurs similaires",
+          "col": "brut_N",
+          "ref": "15600.00",
+          "pred": null,
+          "type": "manquant"
+        },
+        {
+          "ligne": "Brevets, marques , droits et valeurs similaires",
+          "col": "amort_prov_N",
+          "ref": "15600.00",
+          "pred": null,
+          "type": "manquant"
+        },
+        {
+          "ligne": "Terrains",
+          "col": "brut_N",
+          "ref": null,
+          "pred": "2476201.66",
+          "type": "invente"
+        },
+        {
+          "ligne": "Terrains",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "1978700.24",
+          "type": "invente"
+        },
+        {
+          "ligne": "Terrains",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "497501.42",
+          "type": "invente"
+        },
+        {
+          "ligne": "Terrains",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "614626.42",
+          "type": "invente"
+        },
+        {
+          "ligne": "Constructions",
+          "col": "brut_N",
+          "ref": "2476201.66",
+          "pred": "23187.60",
+          "type": "decalage_ligne"
+        },
+        {
+          "ligne": "Constructions",
+          "col": "amort_prov_N",
+          "ref": "1978700.24",
+          "pred": "23187.60",
+          "type": "decalage_ligne"
+        },
+        {
+          "ligne": "Constructions",
+          "col": "montant_net_N",
+          "ref": "497501.42",
+          "pred": null,
+          "type": "manquant"
+        },
+        {
+          "ligne": "Constructions",
+          "col": "montant_net_N1",
+          "ref": "614626.42",
+          "pred": null,
+          "type": "manquant"
+        },
+        {
+          "ligne": "Installations techniques, matériel et outillage",
+          "col": "brut_N",
+          "ref": "23187.60",
+          "pred": "551457.34",
+          "type": "decalage_ligne"
+        },
+        {
+          "ligne": "Installations techniques, matériel et outillage",
+          "col": "amort_prov_N",
+          "ref": "23187.60",
+          "pred": "551457.34",
+          "type": "decalage_ligne"
+        },
+        {
+          "ligne": "Matériel de transport",
+          "col": "brut_N",
+          "ref": "551457.34",
+          "pred": "311753.85",
+          "type": "decalage_ligne"
+        },
+        {
+          "ligne": "Matériel de transport",
+          "col": "amort_prov_N",
+          "ref": "551457.34",
+          "pred": "262424.66",
+          "type": "decalage_ligne"
+        },
+        {
+          "ligne": "Matériel de transport",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "49329.19",
+          "type": "invente"
+        },
+        {
+          "ligne": "Matériel de transport",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "51410.26",
+          "type": "invente"
+        },
+        {
+          "ligne": "Mobilier, matériel de bureau et aménagements",
+          "col": "brut_N",
+          "ref": "311753.85",
+          "pred": null,
+          "type": "manquant"
+        },
+        {
+          "ligne": "Mobilier, matériel de bureau et aménagements",
+          "col": "amort_prov_N",
+          "ref": "262424.66",
+          "pred": null,
+          "type": "manquant"
+        },
+        {
+          "ligne": "Mobilier, matériel de bureau et aménagements",
+          "col": "montant_net_N",
+          "ref": "49329.19",
+          "pred": null,
+          "type": "manquant"
+        },
+        {
+          "ligne": "Mobilier, matériel de bureau et aménagements",
+          "col": "montant_net_N1",
+          "ref": "51410.26",
+          "pred": null,
+          "type": "manquant"
+        },
+        {
+          "ligne": "Chèques et valeurs à encaisser",
+          "col": "brut_N",
+          "ref": null,
+          "pred": "1747266.28",
+          "type": "invente"
+        },
+        {
+          "ligne": "Chèques et valeurs à encaisser",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "1747266.28",
+          "type": "invente"
+        },
+        {
+          "ligne": "Chèques et valeurs à encaisser",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "1321826.25",
+          "type": "invente"
+        },
+        {
+          "ligne": "Banques, T.G. et C.P. débiteurs",
+          "col": "brut_N",
+          "ref": "1747266.28",
+          "pred": "94167.08",
+          "type": "decalage_ligne"
+        },
+        {
+          "ligne": "Banques, T.G. et C.P. débiteurs",
+          "col": "montant_net_N",
+          "ref": "1747266.28",
+          "pred": "94167.08",
+          "type": "decalage_ligne"
+        },
+        {
+          "ligne": "Banques, T.G. et C.P. débiteurs",
+          "col": "montant_net_N1",
+          "ref": "1321826.25",
+          "pred": "442131.46",
+          "type": "decalage_ligne"
+        },
+        {
+          "ligne": "Caisses, régie d'avances et accréditifs",
+          "col": "brut_N",
+          "ref": "94167.08",
+          "pred": null,
+          "type": "manquant"
+        },
+        {
+          "ligne": "Caisses, régie d'avances et accréditifs",
+          "col": "montant_net_N",
+          "ref": "94167.08",
+          "pred": null,
+          "type": "manquant"
+        },
+        {
+          "ligne": "Caisses, régie d'avances et accréditifs",
+          "col": "montant_net_N1",
+          "ref": "442131.46",
+          "pred": null,
+          "type": "manquant"
+        }
+      ]
+    },
+    {
+      "nature": "passif",
+      "cellules_ok": 42,
+      "cellules_total": 44,
+      "toutes_cellules_ok": 76,
+      "toutes_cellules": 82,
+      "lignes_trouvees": 41,
+      "lignes_ref": 41,
+      "lignes_extraites": 41,
+      "date_ok": true,
+      "erreurs": [
+        {
+          "ligne": "Emprunts obligataires",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "2147840.93",
+          "type": "invente"
+        },
+        {
+          "ligne": "Emprunts obligataires",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "2566970.38",
+          "type": "invente"
+        },
+        {
+          "ligne": "Autres dettes de financement",
+          "col": "montant_net_N",
+          "ref": "2147840.93",
+          "pred": null,
+          "type": "manquant"
+        },
+        {
+          "ligne": "Autres dettes de financement",
+          "col": "montant_net_N1",
+          "ref": "2566970.38",
+          "pred": null,
+          "type": "manquant"
+        },
+        {
+          "ligne": "Crédits d'escomptes",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "418.74",
+          "type": "invente"
+        },
+        {
+          "ligne": "Crédits d'escomptes",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "418.74",
+          "type": "invente"
+        }
+      ]
+    }
+  ]
+}

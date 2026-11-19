@@ -1,0 +1,157 @@
+```json
+{
+  "passif": {
+    "exercice_clos": "31:12:2024",
+    "unite": "MAD",
+    "lignes": [
+      {
+        "poste": "Capital social ou personnel (1)",
+        "type": "rubrique",
+        "rubrique": "Capital social ou personnel",
+        "montant_net_N": 9665461.84,
+        "montant_net_N1": 8831813.73
+      },
+      {
+        "poste": "Actionnaires, capital sourci non appelé",
+        "type": "rubrique",
+        "rubrique": "Actionnaires, capital sourci non appelé",
+        "montant_net_N": 500000.00,
+        "montant_net_N1": 500000.00
+      },
+      {
+        "poste": "Primes d'émission, de fusion et d'apport",
+        "type": "rubrique",
+        "rubrique": "Primes d'émission, de fusion et d'apport",
+        "montant_net_N": 0.00,
+        "montant_net_N1": 0.00
+      },
+      {
+        "poste": "Ecart de réévaluation",
+        "type": "rubrique",
+        "rubrique": "Ecart de réévaluation",
+        "montant_net_N": 10000.00,
+        "montant_net_N1": 10000.00
+      },
+      {
+        "poste": "Réserves légales",
+        "type": "rubrique",
+        "rubrique": "Réserves légales",
+        "montant_net_N": 0.00,
+        "montant_net_N1": 0.00
+      },
+      {
+        "poste": "Autres réserves",
+        "type": "rubrique",
+        "rubrique": "Autres réserves",
+        "montant_net_N": -20 171.22,
+        "montant_net_N1": -20 171.22
+      },
+      {
+        "poste": "Report à nouveau (2)",
+        "type": "rubrique",
+        "rubrique": "Report à nouveau",
+        "montant_net_N": 8 341 984.95,
+        "montant_net_N1": 7 882 780.80
+      },
+      {
+        "poste": "Résultat nets en instance d'affectation (2)",
+        "type": "rubrique",
+        "rubrique": "Résultat nets en instance d'affectation",
+        "montant_net_N": 831668.11,
+        "montant_net_N1": 459 240.15
+      },
+      {
+        "poste": "CAPITAUX PROPRES ASSIMILES",
+        "type": "rubrique",
+        "rubrique": "CAPITAUX PROPRES ASSIMILES",
+        "montant_net_N": 0.00,
+        "montant_net_N1": 0.00
+      },
+      {
+        "poste": "Subvention d'investissement",
+        "type": "rubrique",
+        "rubrique": "Subvention d'investissement",
+        "montant_net_N": 0.00,
+        "montant_net_N1": 0.00
+      },
+      {
+        "poste": "Provisions réglementaires",
+        "type": "rubrique",
+        "rubrique": "Provisions réglementaires",
+        "montant_net_N": 0.00,
+        "montant_net_N1": 0.00
+      },
+      {
+        "poste": "DETTES DE FINANCEMENT",
+        "type": "rubrique",
+        "rubrique": "DETTES DE FINANCEMENT",
+        "montant_net_N": 2147840.93,
+        "montant_net_N1": 2566970.38
+      },
+      {
+        "poste": "Emprunts obligatoires",
+        "type": "rubrique",
+        "rubrique": "Emprunts obligatoires",
+        "montant_net_N": 2147840.93,
+        "montant_net_N1": 2566970.38
+      },
+      {
+        "poste": "Autres dettes de financement",
+        "type": "rubrique",
+        "rubrique": "Autres dettes de financement",
+        "montant_net_N": 0.00,
+        "montant_net_N1": 0.00
+      },
+      {
+        "poste": "PROVISIONS DURABLES POUR RISQUES ET CHARGES",
+        "type": "rubrique",
+        "rubrique": "PROVISIONS DURABLES POUR RISQUES ET CHARGES",
+        "montant_net_N": 139434.00,
+        "montant_net_N1": 139434.00
+      },
+      {
+        "poste": "Provisions pour risques",
+        "type": "rubrique",
+        "rubrique": "Provisions pour risques",
+        "montant_net_N": 139434.00,
+        "montant_net_N1": 139434.00
+      },
+      {
+        "poste": "Provisions pour charge",
+        "type": "rubrique",
+        "rubrique": "Provisions pour charge",
+        "montant_net_N": 0.00,
+        "montant_net_N1": 0.00
+      },
+      {
+        "poste": "ECART DE CONVERSION - PASSIF",
+        "type": "rubrique",
+        "rubrique": "ECART DE CONVERSION - PASSIF",
+        "montant_net_N": 0.00,
+        "montant_net_N1": 0.00
+      },
+      {
+        "poste": "Augmentation des créances immobilisées",
+        "type": "rubrique",
+        "rubrique": "Augmentation des créances immobilisées",
+        "montant_net_N": 0.00,
+        "montant_net_N1": 0.00
+      },
+      {
+        "poste": "Diminution des dettes de financement",
+        "type": "rubrique",
+        "rubrique": "Diminution des dettes de financement",
+        "montant_net_N": 0.00,
+        "montant_net_N1": 0.00
+      },
+      {
+        "poste": "TOTAL",
+        "type": "total",
+        "rubrique": "TOTAL",
+        "montant_net_N": 11592536.77,
+        "montant_net_N1": 11538218.11
+      }
+    ]
+  }
+}
+```

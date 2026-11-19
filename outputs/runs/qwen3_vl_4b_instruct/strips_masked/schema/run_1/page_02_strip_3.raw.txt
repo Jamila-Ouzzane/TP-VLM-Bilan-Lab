@@ -1,0 +1,49 @@
+{
+  "nature": "passif",
+  "exercice_clos": "31/12/2024",
+  "unite": null,
+  "lignes": [
+    {
+      "poste": "TRESORERIE - PASSIF",
+      "type": "rubrique",
+      "rubrique": null,
+      "montant_net_N": 418.74,
+      "montant_net_N1": 418.74
+    },
+    {
+      "poste": "* Crédits d'escomptes",
+      "type": "poste",
+      "rubrique": "TRESORERIE - PASSIF",
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "* Crédit de trésorerie",
+      "type": "poste",
+      "rubrique": "TRESORERIE - PASSIF",
+      "montant_net_N": 418.74,
+      "montant_net_N1": 418.74
+    },
+    {
+      "poste": "* Banques ( Soldes créditeurs )",
+      "type": "poste",
+      "rubrique": "TRESORERIE - PASSIF",
+      "montant_net_N": 418.74,
+      "montant_net_N1": 418.74
+    },
+    {
+      "poste": "TOTAL III",
+      "type": "total",
+      "rubrique": null,
+      "montant_net_N": 418.74,
+      "montant_net_N1": 418.74
+    },
+    {
+      "poste": "TOTAL I+II+III",
+      "type": "total",
+      "rubrique": null,
+      "montant_net_N": 20702296.47,
+      "montant_net_N1": 21253217.96
+    }
+  ]
+}

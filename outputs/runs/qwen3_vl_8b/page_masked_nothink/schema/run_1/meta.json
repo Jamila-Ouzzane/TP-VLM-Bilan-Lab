@@ -1,0 +1,56 @@
+{
+  "backend": "ollama",
+  "model": "qwen3-vl:8b",
+  "variant": "schema",
+  "run": 1,
+  "doc": "bilan_group_9",
+  "images": "masked",
+  "mode": "page",
+  "num_ctx": 9216,
+  "think": false,
+  "utc": "2026-11-17T23:49:19.758305+00:00",
+  "calls": [
+    {
+      "wall_s": 664.98,
+      "load_s": 0.05,
+      "prompt_eval_s": 1.44,
+      "eval_s": 662.82,
+      "input_tokens": 3476,
+      "output_tokens": 5632,
+      "done_reason": "length",
+      "thinking_chars": 13333,
+      "image_size": [
+        1131,
+        1600
+      ],
+      "tag": "page_01",
+      "json_strict": false,
+      "json_ok": false,
+      "schema_ok": false,
+      "parse_error": "no JSON object found",
+      "schema_error": "not an object",
+      "n_lignes": 0
+    },
+    {
+      "wall_s": 689.64,
+      "load_s": 0.05,
+      "prompt_eval_s": 1.39,
+      "eval_s": 687.54,
+      "input_tokens": 3398,
+      "output_tokens": 5632,
+      "done_reason": "length",
+      "thinking_chars": 17505,
+      "image_size": [
+        1131,
+        1600
+      ],
+      "tag": "page_02",
+      "json_strict": false,
+      "json_ok": false,
+      "schema_ok": false,
+      "parse_error": "no JSON object found",
+      "schema_error": "not an object",
+      "n_lignes": 0
+    }
+  ]
+}

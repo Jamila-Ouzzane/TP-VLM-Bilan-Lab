@@ -1,0 +1,150 @@
+```json
+{
+  "passif": {
+    "exercice_clos": "31/12/2024",
+    "unite": null,
+    "lignes": [
+      {
+        "poste": "CAPITAUX PROPRES",
+        "type": "rubrique",
+        "rubrique": null,
+        "montant_net_N": "9 665 461,84",
+        "montant_net_N1": "8 831 813,73"
+      },
+      {
+        "poste": "Capital social ou personnel (1)",
+        "type": "rubrique",
+        "rubrique": null,
+        "montant_net_N": "500 000,00",
+        "montant_net_N1": "500 000,00"
+      },
+      {
+        "poste": "Actionnaires, capital souscrit non appelé",
+        "type": "rubrique",
+        "rubrique": null,
+        "montant_net_N": "500 000,00",
+        "montant_net_N1": "500 000,00"
+      },
+      {
+        "poste": "Primes d’émission, de fusion et d’apport",
+        "type": "rubrique",
+        "rubrique": null,
+        "montant_net_N": "0,00",
+        "montant_net_N1": "0,00"
+      },
+      {
+        "poste": "Écart de réévaluation",
+        "type": "rubrique",
+        "rubrique": null,
+        "montant_net_N": "10 000,00",
+        "montant_net_N1": "10 000,00"
+      },
+      {
+        "poste": "Réserve légale",
+        "type": "rubrique",
+        "rubrique": null,
+        "montant_net_N": "10 000,00",
+        "montant_net_N1": "10 000,00"
+      },
+      {
+        "poste": "Autres réserves",
+        "type": "rubrique",
+        "rubrique": null,
+        "montant_net_N": "-20 171,22",
+        "montant_net_N1": "-20 171,22"
+      },
+      {
+        "poste": "Report à nouveau (2)",
+        "type": "rubrique",
+        "rubrique": null,
+        "montant_net_N": "-7 882 700,80",
+        "montant_net_N1": "-7 882 700,80"
+      },
+      {
+        "poste": "Résultat net en instance d’affectation (2)",
+        "type": "rubrique",
+        "rubrique": null,
+        "montant_net_N": "8 341 984,95",
+        "montant_net_N1": "459 240,15"
+      },
+      {
+        "poste": "Résultat net (2)",
+        "type": "rubrique",
+        "rubrique": null,
+        "montant_net_N": "831 668,11",
+        "montant_net_N1": "459 240,15"
+      },
+      {
+        "poste": "CAPITAUX PROPRES ASSIMILEES",
+        "type": "rubrique",
+        "rubrique": null,
+        "montant_net_N": "0,00",
+        "montant_net_N1": "0,00"
+      },
+      {
+        "poste": "Subvention d’investissement",
+        "type": "rubrique",
+        "rubrique": null,
+        "montant_net_N": "0,00",
+        "montant_net_N1": "0,00"
+      },
+      {
+        "poste": "Provisions réglementaires",
+        "type": "rubrique",
+        "rubrique": null,
+        "montant_net_N": "2 147 840,93",
+        "montant_net_N1": "2 566 970,38"
+      },
+      {
+        "poste": "DETTES DE FINANCEMENT",
+        "type": "rubrique",
+        "rubrique": null,
+        "montant_net_N": "0,00",
+        "montant_net_N1": "0,00"
+      },
+      {
+        "poste": "Emprunts obligatoires",
+        "type": "rubrique",
+        "rubrique": null,
+        "montant_net_N": "0,00",
+        "montant_net_N1": "0,00"
+      },
+      {
+        "poste": "Autres dettes de financement",
+        "type": "rubrique",
+        "rubrique": null,
+        "montant_net_N": "0,00",
+        "montant_net_N1": "0,00"
+      },
+      {
+        "poste": "PROVISIONS DURABLES POUR RISQUES ET CHARGES",
+        "type": "rubrique",
+        "rubrique": null,
+        "montant_net_N": "139 434,00",
+        "montant_net_N1": "139 434,00"
+      },
+      {
+        "poste": "Provisions pour risques",
+        "type": "rubrique",
+        "rubrique": null,
+        "montant_net_N": "139 434,00",
+        "montant_net_N1": "139 434,00"
+      },
+      {
+        "poste": "Provisions pour charge",
+        "type": "rubrique",
+        "rubrique": null,
+        "montant_net_N": "0,00",
+        "montant_net_N1": "0,00"
+      },
+      {
+        "poste": "TOTAL (A+B+C+D+E)",
+        "type": "total",
+        "rubrique": null,
+        "montant_net_N": "11 952 756,77",
+        "montant_net_N1": "11 538 218,11"
+      }
+    ]
+  }
+}
+```

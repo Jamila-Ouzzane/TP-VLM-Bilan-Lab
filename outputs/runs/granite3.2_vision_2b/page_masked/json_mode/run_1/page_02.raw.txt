@@ -1,0 +1,28 @@
+{
+  "PASSIF": {
+    "EXERCICE CLOS LE : 31/12/2024": {
+      "CAPITAUX PROPRES": {
+        "CAPITAUX PROPRES": {
+          "CAPITAUX PROPRES": {
+            "CAPITAUX PROPRES": {
+              "CAPITAUX PROPRES": {
+                "CAPITAUX PROPRES": {
+                  "CAPITAUX PROPRES": {
+                    "CAPITAUX PROPRES": {
+                     }}}
+                  },
+                  "CAPITAUX PROPRES": {
+                    "CAPITAUX PROPRES": {
+                     }}}
+                  },
+                  "CAPITAUX PROPRES": {
+                    "CAPITAUX PROPRES": {
+                     }}}
+                  },
+                  "CAPITAUX PROPRES": {
+                    "CAPITAUX PROPRES": {
+                     }}}
+                  },
+                  "CAPITAUX PROPRES": {
+                    "CAPITAUX PROPRES": {
+                     }}}

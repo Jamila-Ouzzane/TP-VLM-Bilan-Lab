@@ -1,0 +1,435 @@
+{
+  "PASSIF": {
+    "EXERCICE CLOS LE : 31/12/2024",
+    "EXERCICE PREC.": {
+      "CAPITAUX PROPRES": {
+        "1. Capital personnel débiteur (-)": 500000.00,
+        "2. Bénéficiaire (-)": 10000.00,
+        "3. Déficitaire (-)": 10000.00
+      },
+      "BENEFICIAIRE (-)": 10000.00,
+      "DÉFICITAIRE (-)": 10000.00,
+      "BANQUES ( Soldes créditeurs )": 10000.00,
+      "F.P. : FINANCEMENT PERMANENT": 10000.00
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "6069.00": 49847.72,
+        "229371.67": 239993.94,
+        "3387043.99": 9341514.97
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES DU PASSIF CIRCULANT (Hors Trésorerie)": {
+      "T. : TRESORERIE": {
+        "418.74": 418.74,
+        "418.74": 418.74,
+        "418.74": 418.74
+      }
+    },
+    "DETTES D

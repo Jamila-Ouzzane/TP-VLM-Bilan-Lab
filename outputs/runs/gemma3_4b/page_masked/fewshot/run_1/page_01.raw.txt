@@ -1,0 +1,234 @@
+```json
+{
+  "nature": "actif",
+  "exercice_clos": "31/12/2024",
+  "unite": null,
+  "lignes": [
+    {
+      "poste": "IMMOBILISATIONS NON-VALEURS",
+      "type": "rubrique",
+      "rubrique": null,
+      "brut_N": 226804.00,
+      "amort_prov_N": 224569.25,
+      "montant_net_N": 2435.75,
+      "montant_net_N1": 2435.75
+    },
+    {
+      "poste": "Frais préliminaires",
+      "type": "poste",
+      "rubrique": "IMMOBILISATIONS NON-VALEURS",
+      "brut_N": null,
+      "amort_prov_N": null,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "Charges à répartir sur plusieurs exercices",
+      "type": "poste",
+      "rubrique": "IMMOBILISATIONS NON-VALEURS",
+      "brut_N": null,
+      "amort_prov_N": null,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "Primes de remboursement des obligations",
+      "type": "poste",
+      "rubrique": "IMMOBILISATIONS NON-VALEURS",
+      "brut_N": null,
+      "amort_prov_N": null,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "IMMOBILISATIONS INCORPORELLES",
+      "type": "rubrique",
+      "rubrique": null,
+      "brut_N": 15600.00,
+      "amort_prov_N": 15600.00,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "Immobilisations en recherche et développement",
+      "type": "poste",
+      "rubrique": "IMMOBILISATIONS INCORPORELLES",
+      "brut_N": null,
+      "amort_prov_N": null,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "Brevets, marques, droits et valeurs similaires",
+      "type": "poste",
+      "rubrique": "IMMOBILISATIONS INCORPORELLES",
+      "brut_N": 15600.00,
+      "amort_prov_N": 15600.00,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "Autres immobilisations incorporelles",
+      "type": "poste",
+      "rubrique": "IMMOBILISATIONS INCORPORELLES",
+      "brut_N": null,
+      "amort_prov_N": null,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "IMMOBILISATIONS CORPORELLES",
+      "type": "rubrique",
+      "rubrique": null,
+      "brut_N": 3462600.45,
+      "amort_prov_N": 2815769.84,
+      "montant_net_N": 546830.61,
+      "montant_net_N1": 666036.68
+    },
+    {
+      "poste": "Terrains",
+      "type": "poste",
+      "rubrique": "IMMOBILISATIONS CORPORELLES",
+      "brut_N": null,
+      "amort_prov_N": null,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "Constructions",
+      "type": "poste",
+      "rubrique": "IMMOBILISATIONS CORPORELLES",
+      "brut_N": 2470261.06,
+      "amort_prov_N": 197970.24,
+      "montant_net_N": 497501.42,
+      "montant_net_N1": 614626.42
+    },
+    {
+      "poste": "Installations techniques, matériel et outillage",
+      "type": "poste",
+      "rubrique": "IMMOBILISATIONS CORPORELLES",
+      "brut_N": 231876.40,
+      "amort_prov_N": 231876.40,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "Matériel de transport",
+      "type": "poste",
+      "rubrique": "IMMOBILISATIONS CORPORELLES",
+      "brut_N": 551457.34,
+      "amort_prov_N": 551457.34,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "Mobilier, matériel de bureau et aménagements",
+      "type": "poste",
+      "rubrique": "IMMOBILISATIONS CORPORELLES",
+      "brut_N": 311735.85,
+      "amort_prov_N": 262424.66,
+      "montant_net_N": 493219.19,
+      "montant_net_N1": 514102.66
+    },
+    {
+      "poste": "Autres immobilisations corporelles",
+      "type": "poste",
+      "rubrique": "IMMOBILISATIONS CORPORELLES",
+      "brut_N": null,
+      "amort_prov_N": null,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "IMMOBILISATIONS EN COURS",
+      "type": "rubrique",
+      "rubrique": null,
+      "brut_N": null,
+      "amort_prov_N": null,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "IMMOBILISATIONS FINANCIERES",
+      "type": "rubrique",
+      "rubrique": null,
+      "brut_N": 3005099.00,
+      "amort_prov_N": 3055900.00,
+      "montant_net_N": 549074.36,
+      "montant_net_N1": 668280.44
+    },
+    {
+      "poste": "Prêts immobilisés",
+      "type": "poste",
+      "rubrique": "IMMOBILISATIONS FINANCIERES",
+      "brut_N": null,
+      "amort_prov_N": null,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "Autres créances financières",
+      "type": "poste",
+      "rubrique": "IMMOBILISATIONS FINANCIERES",
+      "brut_N": null,
+      "amort_prov_N": null,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "Titres de participation",
+      "type": "poste",
+      "rubrique": "IMMOBILISATIONS FINANCIERES",
+      "brut_N": 551457.34,
+      "amort_prov_N": 551457.34,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "Autres titres immobilisés",
+      "type": "poste",
+      "rubrique": "IMMOBILISATIONS FINANCIERES",
+      "brut_N": null,
+      "amort_prov_N": null,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "ECART DE CONVERSION - ECPT",
+      "type": "rubrique",
+      "rubrique": null,
+      "brut_N": null,
+      "amort_prov_N": null,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "Diminution des créances immobilisées",
+      "type": "poste",
+      "rubrique": "ECART DE CONVERSION - ECPT",
+      "brut_N": null,
+      "amort_prov_N": null,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "Augmentation des dettes de financement",
+      "type": "poste",
+      "rubrique": "ECART DE CONVERSION - ECPT",
+      "brut_N": null,
+      "amort_prov_N": null,
+      "montant_net_N": null,
+      "montant_net_N1": null
+    },
+    {
+      "poste": "TOTAL I",
+      "type": "total",
+      "rubrique": null,
+      "brut_N": 3005099.00,
+      "amort_prov_N": 3055900.00,
+      "montant_net_N": 549074.36,
+      "montant_net_N1": 668280.44
+    }
+  ]
+}
+```

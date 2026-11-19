@@ -1,0 +1,311 @@
+{
+  "document": "bilan_group_9",
+  "modele": "minicpm-v:8b",
+  "variante": "baseline",
+  "pages": {
+    "actif": {
+      "nature": "actif",
+      "exercice_clos": "31/12/2024",
+      "unite": null,
+      "lignes": [
+        {
+          "poste": "IMMOBILISATIONS EN NON-VALEURS",
+          "type": "rubrique",
+          "rubrique": "A",
+          "brut_N": "226804.00",
+          "amort_prov_N": "224562.25",
+          "montant_net_N": "2243.75",
+          "montant_net_N1": "2243.75"
+        },
+        {
+          "poste": "Charges à répartir sur plusieurs exercices",
+          "type": "rubrique",
+          "rubrique": "A",
+          "brut_N": "8206.00",
+          "amort_prov_N": "8206.00",
+          "montant_net_N": "2243.75",
+          "montant_net_N1": "2243.75"
+        },
+        {
+          "poste": "Primes de remboursement des obligations",
+          "type": "rubrique",
+          "rubrique": "A",
+          "brut_N": "218598.00",
+          "amort_prov_N": "216354.25",
+          "montant_net_N": "2243.75",
+          "montant_net_N1": "2243.75"
+        },
+        {
+          "poste": "IMMOBILISATIONS INCORPORELLES",
+          "type": "rubrique",
+          "rubrique": "B",
+          "brut_N": "15600.00",
+          "amort_prov_N": "15600.00",
+          "montant_net_N": "2243.75",
+          "montant_net_N1": "2243.75"
+        },
+        {
+          "poste": "Brevets, marques, droits et valeurs similaires",
+          "type": "rubrique",
+          "rubrique": "B",
+          "brut_N": "15600.00",
+          "amort_prov_N": "15600.00",
+          "montant_net_N": "2243.75",
+          "montant_net_N1": "2243.75"
+        },
+        {
+          "poste": "Fonds commercial",
+          "type": "rubrique",
+          "rubrique": "B",
+          "brut_N": "15600.00",
+          "amort_prov_N": "15600.00",
+          "montant_net_N": "2243.75",
+          "montant_net_N1": "2243.75"
+        },
+        {
+          "poste": "Autres immobilisations incorporelles",
+          "type": "rubrique",
+          "rubrique": "B",
+          "brut_N": "362100.00",
+          "amort_prov_N": "2815769.84",
+          "montant_net_N": "546830.61",
+          "montant_net_N1": "663066.38"
+        },
+        {
+          "poste": "IMMOBILISATIONS CORPORÉLES",
+          "type": "rubrique",
+          "rubrique": "C",
+          "brut_N": "3262100.00",
+          "amort_prov_N": "2815769.84",
+          "montant_net_N": "546830.61",
+          "montant_net_N1": "663066.38"
+        },
+        {
+          "poste": "TERRAINS",
+          "type": "rubrique",
+          "rubrique": "C",
+          "brut_N": "1978700.24",
+          "amort_prov_N": "231187.60",
+          "montant_net_N": "497501.42",
+          "montant_net_N1": "614626.42"
+        },
+        {
+          "poste": "Constructions",
+          "type": "rubrique",
+          "rubrique": "C",
+          "brut_N": "2472201.66",
+          "amort_prov_N": "231187.60",
+          "montant_net_N": "497501.42",
+          "montant_net_N1": "614626.42"
+        },
+        {
+          "poste": "A.I. Installations techniques, matériel et outillage",
+          "type": "rubrique",
+          "rubrique": "C",
+          "brut_N": "23187.60",
+          "amort_prov_N": "23187.60",
+          "montant_net_N": "497501.42",
+          "montant_net_N1": "614626.42"
+        },
+        {
+          "poste": "Matériel de transport",
+          "type": "rubrique",
+          "rubrique": "C",
+          "brut_N": "551457.34",
+          "amort_prov_N": "551457.34",
+          "montant_net_N": "497501.42",
+          "montant_net_N1": "614626.42"
+        },
+        {
+          "poste": "Mobilier, matériel de bureau et aménagements",
+          "type": "rubrique",
+          "rubrique": "C",
+          "brut_N": "311753.85",
+          "amort_prov_N": "262424.66",
+          "montant_net_N": "497501.42",
+          "montant_net_N1": "51492.32"
+        },
+        {
+          "poste": "Autres immobilisations corporées",
+          "type": "rubrique",
+          "rubrique": "C",
+          "brut_N": "360100.00",
+          "amort_prov_N": "360100.00",
+          "montant_net_N": "497501.42",
+          "montant_net_N1": "51492.32"
+        },
+        {
+          "poste": "IMMOBILISATIONS FINANCIÈRES",
+          "type": "rubrique",
+          "rubrique": "D",
+          "brut_N": "546830.61",
+          "amort_prov_N": "546830.61",
+          "montant_net_N": "497501.42",
+          "montant_net_N1": "51492.32"
+        },
+        {
+          "poste": "Prêts immobiliers",
+          "type": "rubrique",
+          "rubrique": "D",
+          "brut_N": "551457.34",
+          "amort_prov_N": "551457.34",
+          "montant_net_N": "497501.42",
+          "montant_net_N1": "51492.32"
+        },
+        {
+          "poste": "Autres créances financières",
+          "type": "rubrique",
+          "rubrique": "D",
+          "brut_N": "551457.34",
+          "amort_prov_N": "551457.34",
+          "montant_net_N": "497501.42",
+          "montant_net_N1": "51492.32"
+        },
+        {
+          "poste": "Titres de participation",
+          "type": "rubrique",
+          "rubrique": "D",
+          "brut_N": "311753.85",
+          "amort_prov_N": "262424.66",
+          "montant_net_N": "497501.42",
+          "montant_net_N1": "51492.32"
+        },
+        {
+          "poste": "Titres immobiliers",
+          "type": "rubrique",
+          "rubrique": "D",
+          "brut_N": "360100.00",
+          "amort_prov_N": "360100.00",
+          "montant_net_N": "497501.42",
+          "montant_net_N1": "51492.32"
+        },
+        {
+          "poste": "ECART DE CONVERSION - ACTIF",
+          "type": "rubrique",
+          "rubrique": "E",
+          "brut_N": "3605004.45",
+          "amort_prov_N": "3055930.09",
+          "montant_net_N": "549074.36",
+          "montant_net_N1": "668280.43"
+        },
+        {
+          "poste": "Diminution des créances immobilières",
+          "type": "rubrique",
+          "rubrique": "E",
+          "brut_N": "1841433.36",
+          "amort_prov_N": "1841433.36",
+          "montant_net_N": "1763951.71",
+          "montant_net_N1": "1763951.71"
+        },
+        {
+          "poste": "Augmentation des dettes de financement",
+          "type": "rubrique",
+          "rubrique": "E",
+          "brut_N": "1841433.36",
+          "amort_prov_N": "1841433.36",
+          "montant_net_N": "1763951.71",
+          "montant_net_N1": "1763951.71"
+        },
+        {
+          "poste": "TOTAL I",
+          "type": "rubrique",
+          "rubrique": "E",
+          "brut_N": "3605004.45",
+          "amort_prov_N": "3055930.09",
+          "montant_net_N": "549074.36",
+          "montant_net_N1": "668280.43"
+        },
+        {
+          "poste": "STOCKS",
+          "type": "rubrique",
+          "rubrique": "F",
+          "brut_N": "3131788.75",
+          "amort_prov_N": "18311788.75",
+          "montant_net_N": "18820979.28",
+          "montant_net_N1": "18820979.28"
+        },
+        {
+          "poste": "Marchandises",
+          "type": "rubrique",
+          "rubrique": "F",
+          "brut_N": "1841433.36",
+          "amort_prov_N": "1841433.36",
+          "montant_net_N": "1763951.71",
+          "montant_net_N1": "1763951.71"
+        },
+        {
+          "poste": "Matériel et fournitures consommables",
+          "type": "rubrique",
+          "rubrique": "F",
+          "brut_N": "1841433.36",
+          "amort_prov_N": "1841433.36",
+          "montant_net_N": "1763951.71",
+          "montant_net_N1": "1763951.71"
+        },
+        {
+          "poste": "Produits finis",
+          "type": "rubrique",
+          "rubrique": "F",
+          "brut_N": "1841433.36",
+          "amort_prov_N": "1841433.36",
+          "montant_net_N": "1763951.71",
+          "montant_net_N1": "1763951.71"
+        },
+        {
+          "poste": "TOTAL II",
+          "type": "rubrique",
+          "rubrique": "F",
+          "brut_N": "3131788.75",
+          "amort_prov_N": "18311788.75",
+          "montant_net_N": "18820979.28",
+          "montant_net_N1": "18820979.28"
+        },
+        {
+          "poste": "TRESORERIE - ACTIF",
+          "type": "rubrique",
+          "rubrique": "G",
+          "brut_N": "1841433.36",
+          "amort_prov_N": "1841433.36",
+          "montant_net_N": "1763951.71",
+          "montant_net_N1": "1763951.71"
+        },
+        {
+          "poste": "Cheques et valeurs à encaisser",
+          "type": "rubrique",
+          "rubrique": "G",
+          "brut_N": "1747266.28",
+          "amort_prov_N": "1747266.28",
+          "montant_net_N": "1321826.25",
+          "montant_net_N1": "1321826.25"
+        },
+        {
+          "poste": "Banques, C.T.P. et C.P. débiteurs",
+          "type": "rubrique",
+          "rubrique": "G",
+          "brut_N": "94167.08",
+          "amort_prov_N": "94167.08",
+          "montant_net_N": "442131.46",
+          "montant_net_N1": "442131.46"
+        },
+        {
+          "poste": "TOTAL III",
+          "type": "rubrique",
+          "rubrique": "G",
+          "brut_N": "1841433.36",
+          "amort_prov_N": "1841433.36",
+          "montant_net_N": "1763951.71",
+          "montant_net_N1": "1763951.71"
+        },
+        {
+          "poste": "TOTAL I+II+III",
+          "type": "rubrique",
+          "rubrique": "G",
+          "brut_N": "23758226.56",
+          "amort_prov_N": "3055930.09",
+          "montant_net_N": "20702296.42",
+          "montant_net_N1": "21253217.96"
+        }
+      ]
+    }
+  }
+}

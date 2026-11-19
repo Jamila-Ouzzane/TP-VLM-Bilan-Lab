@@ -1,0 +1,133 @@
+{
+  "document": "bilan_group_9",
+  "modele": "gemma3:4b",
+  "variante": "role",
+  "pages": {
+    "passif": {
+      "nature": "passif",
+      "exercice_clos": "31/12/2024",
+      "unite": "Dirhams Marocains",
+      "lignes": [
+        {
+          "poste": "Capital social ou personnel (1)",
+          "type": "rubrique",
+          "rubrique": null,
+          "montant_net_N": "9665461.84",
+          "montant_net_N1": "8831813.73"
+        },
+        {
+          "poste": "Actionnaires, capital sourci non appelé",
+          "type": "rubrique",
+          "rubrique": null,
+          "montant_net_N": "500000.00",
+          "montant_net_N1": "500000.00"
+        },
+        {
+          "poste": "Primes d'émission, de fusion et d'apport",
+          "type": "rubrique",
+          "rubrique": null,
+          "montant_net_N": "0.00",
+          "montant_net_N1": "0.00"
+        },
+        {
+          "poste": "Ecart de réévaluation",
+          "type": "rubrique",
+          "rubrique": null,
+          "montant_net_N": "0.00",
+          "montant_net_N1": "0.00"
+        },
+        {
+          "poste": "Réserve légale",
+          "type": "rubrique",
+          "rubrique": null,
+          "montant_net_N": "10000.00",
+          "montant_net_N1": "10000.00"
+        },
+        {
+          "poste": "Autres réserves",
+          "type": "rubrique",
+          "rubrique": null,
+          "montant_net_N": "-20171.22",
+          "montant_net_N1": "-20171.22"
+        },
+        {
+          "poste": "Report à nouveau (2)",
+          "type": "rubrique",
+          "rubrique": null,
+          "montant_net_N": "-7162.20",
+          "montant_net_N1": "-7162.20"
+        },
+        {
+          "poste": "Résultat net en instance d'affectation (2)",
+          "type": "rubrique",
+          "rubrique": null,
+          "montant_net_N": "834984.95",
+          "montant_net_N1": "459720.15"
+        },
+        {
+          "poste": "Résultat net de l'exercice (2)",
+          "type": "rubrique",
+          "rubrique": null,
+          "montant_net_N": "834668.11",
+          "montant_net_N1": null
+        },
+        {
+          "poste": "Capitaux propres assimilés",
+          "type": "rubrique",
+          "rubrique": null,
+          "montant_net_N": "11592756.77",
+          "montant_net_N1": "11538218.11"
+        },
+        {
+          "poste": "Subvention d'investissement",
+          "type": "rubrique",
+          "rubrique": null,
+          "montant_net_N": "0.00",
+          "montant_net_N1": "0.00"
+        },
+        {
+          "poste": "Provisions réglementées",
+          "type": "rubrique",
+          "rubrique": null,
+          "montant_net_N": "2147840.93",
+          "montant_net_N1": "2566970.38"
+        },
+        {
+          "poste": "Autres dettes de financement",
+          "type": "rubrique",
+          "rubrique": null,
+          "montant_net_N": "0.00",
+          "montant_net_N1": "0.00"
+        },
+        {
+          "poste": "Dettes de conversion > Passif",
+          "type": "rubrique",
+          "rubrique": null,
+          "montant_net_N": "139434.00",
+          "montant_net_N1": "139434.00"
+        },
+        {
+          "poste": "Provisions pour risques",
+          "type": "rubrique",
+          "rubrique": null,
+          "montant_net_N": "139434.00",
+          "montant_net_N1": "139434.00"
+        },
+        {
+          "poste": "Provisions pour charge",
+          "type": "rubrique",
+          "rubrique": null,
+          "montant_net_N": "0.00",
+          "montant_net_N1": "0.00"
+        },
+        {
+          "poste": "TOTAL (A+B+C+D+E)",
+          "type": "total",
+          "rubrique": null,
+          "montant_net_N": "11592756.77",
+          "montant_net_N1": "11538218.11"
+        }
+      ]
+    }
+  }
+}

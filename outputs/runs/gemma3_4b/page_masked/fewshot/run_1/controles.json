@@ -1,0 +1,403 @@
+{
+  "resume": {
+    "ok": 11,
+    "ecart": 32,
+    "indetermine": 6,
+    "equilibre_N": "ecart",
+    "equilibre_N1": "ecart"
+  },
+  "controles": [
+    {
+      "check": "R:IMMOBILISATIONS NON-VALEURS",
+      "col": "brut_N",
+      "statut": "ecart",
+      "attendu": "226804.00",
+      "calcule": "0",
+      "page": "actif"
+    },
+    {
+      "check": "R:IMMOBILISATIONS NON-VALEURS",
+      "col": "amort_prov_N",
+      "statut": "ecart",
+      "attendu": "224569.25",
+      "calcule": "0",
+      "page": "actif"
+    },
+    {
+      "check": "R:IMMOBILISATIONS NON-VALEURS",
+      "col": "montant_net_N",
+      "statut": "ecart",
+      "attendu": "2435.75",
+      "calcule": "0",
+      "page": "actif"
+    },
+    {
+      "check": "R:IMMOBILISATIONS NON-VALEURS",
+      "col": "montant_net_N1",
+      "statut": "ecart",
+      "attendu": "2435.75",
+      "calcule": "0",
+      "page": "actif"
+    },
+    {
+      "check": "R:IMMOBILISATIONS INCORPORELLES",
+      "col": "brut_N",
+      "statut": "ok",
+      "attendu": "15600.00",
+      "calcule": "15600.00",
+      "page": "actif"
+    },
+    {
+      "check": "R:IMMOBILISATIONS INCORPORELLES",
+      "col": "amort_prov_N",
+      "statut": "ok",
+      "attendu": "15600.00",
+      "calcule": "15600.00",
+      "page": "actif"
+    },
+    {
+      "check": "R:IMMOBILISATIONS CORPORELLES",
+      "col": "brut_N",
+      "statut": "ecart",
+      "attendu": "3462600.45",
+      "calcule": "3565330.65",
+      "page": "actif"
+    },
+    {
+      "check": "R:IMMOBILISATIONS CORPORELLES",
+      "col": "amort_prov_N",
+      "statut": "ecart",
+      "attendu": "2815769.84",
+      "calcule": "1243728.64",
+      "page": "actif"
+    },
+    {
+      "check": "R:IMMOBILISATIONS CORPORELLES",
+      "col": "montant_net_N",
+      "statut": "ecart",
+      "attendu": "546830.61",
+      "calcule": "990720.61",
+      "page": "actif"
+    },
+    {
+      "check": "R:IMMOBILISATIONS CORPORELLES",
+      "col": "montant_net_N1",
+      "statut": "ecart",
+      "attendu": "666036.68",
+      "calcule": "1128729.08",
+      "page": "actif"
+    },
+    {
+      "check": "R:IMMOBILISATIONS FINANCIERES",
+      "col": "brut_N",
+      "statut": "ecart",
+      "attendu": "3005099.00",
+      "calcule": "551457.34",
+      "page": "actif"
+    },
+    {
+      "check": "R:IMMOBILISATIONS FINANCIERES",
+      "col": "amort_prov_N",
+      "statut": "ecart",
+      "attendu": "3055900.00",
+      "calcule": "551457.34",
+      "page": "actif"
+    },
+    {
+      "check": "R:IMMOBILISATIONS FINANCIERES",
+      "col": "montant_net_N",
+      "statut": "ecart",
+      "attendu": "549074.36",
+      "calcule": "0",
+      "page": "actif"
+    },
+    {
+      "check": "R:IMMOBILISATIONS FINANCIERES",
+      "col": "montant_net_N1",
+      "statut": "ecart",
+      "attendu": "668280.44",
+      "calcule": "0",
+      "page": "actif"
+    },
+    {
+      "check": "M:TOTAL I",
+      "col": "brut_N",
+      "statut": "ecart",
+      "attendu": "3005099.00",
+      "calcule": "6710103.45",
+      "page": "actif"
+    },
+    {
+      "check": "M:TOTAL I",
+      "col": "amort_prov_N",
+      "statut": "ecart",
+      "attendu": "3055900.00",
+      "calcule": "6111839.09",
+      "page": "actif"
+    },
+    {
+      "check": "M:TOTAL I",
+      "col": "montant_net_N",
+      "statut": "ecart",
+      "attendu": "549074.36",
+      "calcule": "1098340.72",
+      "page": "actif"
+    },
+    {
+      "check": "M:TOTAL I",
+      "col": "montant_net_N1",
+      "statut": "ecart",
+      "attendu": "668280.44",
+      "calcule": "1336752.87",
+      "page": "actif"
+    },
+    {
+      "check": "N:IMMOBILISATIONS NON-VALEURS",
+      "col": "montant_net_N",
+      "statut": "ecart",
+      "attendu": "2435.75",
+      "calcule": "2234.75",
+      "page": "actif"
+    },
+    {
+      "check": "N:IMMOBILISATIONS INCORPORELLES",
+      "col": "montant_net_N",
+      "statut": "ok",
+      "attendu": null,
+      "calcule": "0.00",
+      "page": "actif"
+    },
+    {
+      "check": "N:Brevets, marques, droits et valeurs simi",
+      "col": "montant_net_N",
+      "statut": "ok",
+      "attendu": null,
+      "calcule": "0.00",
+      "page": "actif"
+    },
+    {
+      "check": "N:IMMOBILISATIONS CORPORELLES",
+      "col": "montant_net_N",
+      "statut": "ecart",
+      "attendu": "546830.61",
+      "calcule": "646830.61",
+      "page": "actif"
+    },
+    {
+      "check": "N:Constructions",
+      "col": "montant_net_N",
+      "statut": "ecart",
+      "attendu": "497501.42",
+      "calcule": "2272290.82",
+      "page": "actif"
+    },
+    {
+      "check": "N:Installations techniques, matériel et ou",
+      "col": "montant_net_N",
+      "statut": "ok",
+      "attendu": null,
+      "calcule": "0.00",
+      "page": "actif"
+    },
+    {
+      "check": "N:Matériel de transport",
+      "col": "montant_net_N",
+      "statut": "ok",
+      "attendu": null,
+      "calcule": "0.00",
+      "page": "actif"
+    },
+    {
+      "check": "N:Mobilier, matériel de bureau et aménagem",
+      "col": "montant_net_N",
+      "statut": "ecart",
+      "attendu": "493219.19",
+      "calcule": "49311.19",
+      "page": "actif"
+    },
+    {
+      "check": "N:IMMOBILISATIONS FINANCIERES",
+      "col": "montant_net_N",
+      "statut": "ecart",
+      "attendu": "549074.36",
+      "calcule": "-50801.00",
+      "page": "actif"
+    },
+    {
+      "check": "N:Titres de participation",
+      "col": "montant_net_N",
+      "statut": "ok",
+      "attendu": null,
+      "calcule": "0.00",
+      "page": "actif"
+    },
+    {
+      "check": "N:TOTAL I",
+      "col": "montant_net_N",
+      "statut": "ecart",
+      "attendu": "549074.36",
+      "calcule": "-50801.00",
+      "page": "actif"
+    },
+    {
+      "check": "R:CAPITAL SOCIAL OU PERSONNEL (1)",
+      "col": "montant_net_N",
+      "statut": "ecart",
+      "attendu": "9665461.84",
+      "calcule": "500000.00",
+      "page": "passif"
+    },
+    {
+      "check": "R:CAPITAL SOCIAL OU PERSONNEL (1)",
+      "col": "montant_net_N1",
+      "statut": "ecart",
+      "attendu": "8831813.73",
+      "calcule": "500000.00",
+      "page": "passif"
+    },
+    {
+      "check": "R:RESERVE LÉGALE",
+      "col": "montant_net_N",
+      "statut": "ecart",
+      "attendu": "100000.00",
+      "calcule": "1532791.69",
+      "page": "passif"
+    },
+    {
+      "check": "R:RESERVE LÉGALE",
+      "col": "montant_net_N1",
+      "statut": "ecart",
+      "attendu": "100000.00",
+      "calcule": "2597415.73",
+      "page": "passif"
+    },
+    {
+      "check": "R:CAPITAUX PROPRES ASSIMILÉS",
+      "col": "montant_net_N",
+      "statut": "indetermine",
+      "attendu": null,
+      "calcule": "2147840.93",
+      "page": "passif"
+    },
+    {
+      "check": "R:CAPITAUX PROPRES ASSIMILÉS",
+      "col": "montant_net_N1",
+      "statut": "indetermine",
+      "attendu": null,
+      "calcule": "2566970.38",
+      "page": "passif"
+    },
+    {
+      "check": "R:DETTES DE FINANCEMENT",
+      "col": "montant_net_N",
+      "statut": "indetermine",
+      "attendu": null,
+      "calcule": "2147840.93",
+      "page": "passif"
+    },
+    {
+      "check": "R:DETTES DE FINANCEMENT",
+      "col": "montant_net_N1",
+      "statut": "indetermine",
+      "attendu": null,
+      "calcule": "2566970.38",
+      "page": "passif"
+    },
+    {
+      "check": "R:PROVISIONS DURABLES POUR RISQUES ET CHAR",
+      "col": "montant_net_N",
+      "statut": "ok",
+      "attendu": "139434.00",
+      "calcule": "139434.00",
+      "page": "passif"
+    },
+    {
+      "check": "R:PROVISIONS DURABLES POUR RISQUES ET CHAR",
+      "col": "montant_net_N1",
+      "statut": "ok",
+      "attendu": "139434.00",
+      "calcule": "139434.00",
+      "page": "passif"
+    },
+    {
+      "check": "R:DETTES DU PASSIF CIRCULANT",
+      "col": "montant_net_N",
+      "statut": "ecart",
+      "attendu": "8749130.96",
+      "calcule": "2124937.88",
+      "page": "passif"
+    },
+    {
+      "check": "R:DETTES DU PASSIF CIRCULANT",
+      "col": "montant_net_N1",
+      "statut": "ecart",
+      "attendu": "9714581.11",
+      "calcule": "212445.65",
+      "page": "passif"
+    },
+    {
+      "check": "M:TOTAL (1 A (A) + (B)",
+      "col": "montant_net_N",
+      "statut": "ecart",
+      "attendu": "11592756.77",
+      "calcule": "30373973.36",
+      "page": "passif"
+    },
+    {
+      "check": "M:TOTAL (1 A (A) + (B)",
+      "col": "montant_net_N1",
+      "statut": "ecart",
+      "attendu": "11538218.11",
+      "calcule": "30451236.74",
+      "page": "passif"
+    },
+    {
+      "check": "G:TOTAL I+II+III",
+      "col": "montant_net_N",
+      "statut": "indetermine",
+      "attendu": null,
+      "calcule": "11592756.77",
+      "page": "passif"
+    },
+    {
+      "check": "G:TOTAL I+II+III",
+      "col": "montant_net_N1",
+      "statut": "indetermine",
+      "attendu": null,
+      "calcule": "11538218.11",
+      "page": "passif"
+    },
+    {
+      "check": "G:TOTAL I+II+III",
+      "col": "montant_net_N",
+      "statut": "ok",
+      "attendu": "11592756.77",
+      "calcule": "11592756.77",
+      "page": "passif"
+    },
+    {
+      "check": "G:TOTAL I+II+III",
+      "col": "montant_net_N1",
+      "statut": "ok",
+      "attendu": "11538218.11",
+      "calcule": "11538218.11",
+      "page": "passif"
+    },
+    {
+      "check": "B:actif=passif",
+      "col": "montant_net_N",
+      "statut": "ecart",
+      "page": "bilan",
+      "attendu": "549074.36",
+      "calcule": "11592756.77"
+    },
+    {
+      "check": "B:actif=passif",
+      "col": "montant_net_N1",
+      "statut": "ecart",
+      "page": "bilan",
+      "attendu": "668280.44",
+      "calcule": "11538218.11"
+    }
+  ]
+}

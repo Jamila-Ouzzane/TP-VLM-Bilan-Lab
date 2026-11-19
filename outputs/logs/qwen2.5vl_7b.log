@@ -1,0 +1,7 @@
+[    771s] qwen2.5vl:7b baseline     run 1: acc=0.911 (102/112) strict=False schema=True checks ok/ecart/indet=96/25/0 lat=770.0s 
+   ollama ps: [{'name': 'qwen2.5vl:7b', 'size_gb': 5.96, 'vram_gb': 3.37, 'gpu_share': 0.564, 'context': 9216}]
+[   1499s] qwen2.5vl:7b role         run 1: acc=0.929 (104/112) strict=False schema=True checks ok/ecart/indet=96/25/0 lat=728.0s 
+[   2173s] qwen2.5vl:7b constraints  run 1: acc=0.875 (98/112) strict=False schema=False checks ok/ecart/indet=51/22/0 lat=672.9s 
+[   2870s] qwen2.5vl:7b fewshot      run 1: acc=0.964 (108/112) strict=False schema=True checks ok/ecart/indet=55/24/0 lat=695.9s 
+[   3571s] qwen2.5vl:7b json_mode    run 1: acc=0.964 (108/112) strict=True schema=True checks ok/ecart/indet=55/24/0 lat=700.4s 
+[   4278s] qwen2.5vl:7b schema       run 1: acc=0.964 (108/112) strict=True schema=True checks ok/ecart/indet=55/24/0 lat=706.1s 

@@ -1,0 +1,52 @@
+{
+  "backend": "ollama",
+  "model": "qwen3-vl:4b-instruct",
+  "variant": "constraints",
+  "run": 1,
+  "doc": "bilan_group_9",
+  "images": "masked",
+  "mode": "page",
+  "utc": "2026-11-17T16:16:58.120460+00:00",
+  "calls": [
+    {
+      "wall_s": 133.59,
+      "load_s": 0.05,
+      "prompt_eval_s": 12.16,
+      "eval_s": 120.8,
+      "input_tokens": 2333,
+      "output_tokens": 4390,
+      "done_reason": "stop",
+      "image_size": [
+        1131,
+        1600
+      ],
+      "tag": "page_01",
+      "json_strict": true,
+      "json_ok": true,
+      "schema_ok": true,
+      "parse_error": null,
+      "schema_error": null,
+      "n_lignes": 49
+    },
+    {
+      "wall_s": 75.79,
+      "load_s": 0.16,
+      "prompt_eval_s": 0.2,
+      "eval_s": 74.94,
+      "input_tokens": 2311,
+      "output_tokens": 2837,
+      "done_reason": "stop",
+      "image_size": [
+        1131,
+        1600
+      ],
+      "tag": "page_02",
+      "json_strict": true,
+      "json_ok": true,
+      "schema_ok": true,
+      "parse_error": null,
+      "schema_error": null,
+      "n_lignes": 41
+    }
+  ]
+}

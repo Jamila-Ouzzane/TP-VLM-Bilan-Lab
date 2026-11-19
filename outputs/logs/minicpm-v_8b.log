@@ -1,0 +1,7 @@
+[    437s] minicpm-v:8b baseline     run 1: acc=0.250 (28/112) strict=False schema=False checks ok/ecart/indet=3/30/2 lat=436.3s 
+   ollama ps: [{'name': 'minicpm-v:8b', 'size_gb': 5.01, 'vram_gb': 3.24, 'gpu_share': 0.648, 'context': 9216}]
+[    877s] minicpm-v:8b role         run 1: acc=0.464 (52/112) strict=True schema=False checks ok/ecart/indet=6/35/2 lat=439.1s 
+[   1654s] minicpm-v:8b constraints  run 1: acc=0.000 (0/112) strict=False schema=False checks ok/ecart/indet=0/0/2 lat=776.5s 
+[   5120s] minicpm-v:8b fewshot      run 1: acc=0.098 (11/112) strict=False schema=False checks ok/ecart/indet=2/18/4 lat=3464.7s 
+[   5674s] minicpm-v:8b json_mode    run 1: acc=0.116 (13/112) strict=False schema=False checks ok/ecart/indet=0/20/2 lat=554.1s 
+[   6233s] minicpm-v:8b schema       run 1: acc=0.098 (11/112) strict=False schema=False checks ok/ecart/indet=2/18/2 lat=558.9s 

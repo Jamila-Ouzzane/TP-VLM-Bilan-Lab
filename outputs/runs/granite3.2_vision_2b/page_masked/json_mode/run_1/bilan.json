@@ -1,0 +1,13 @@
+{
+  "document": "bilan_group_9",
+  "modele": "granite3.2-vision:2b",
+  "variante": "json_mode",
+  "pages": {
+    "passif": {
+      "nature": "passif",
+      "exercice_clos": null,
+      "unite": null,
+      "lignes": []
+    }
+  }
+}

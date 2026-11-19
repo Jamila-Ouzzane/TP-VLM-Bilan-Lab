@@ -1,0 +1,52 @@
+{
+  "backend": "ollama",
+  "model": "granite3.2-vision:2b",
+  "variant": "role",
+  "run": 1,
+  "doc": "bilan_group_9",
+  "images": "masked",
+  "mode": "page",
+  "utc": "2026-11-17T16:49:35.773402+00:00",
+  "calls": [
+    {
+      "wall_s": 4.94,
+      "load_s": 0.09,
+      "prompt_eval_s": 3.37,
+      "eval_s": 1.02,
+      "input_tokens": 7535,
+      "output_tokens": 63,
+      "done_reason": "stop",
+      "image_size": [
+        1131,
+        1600
+      ],
+      "tag": "page_01",
+      "json_strict": false,
+      "json_ok": false,
+      "schema_ok": false,
+      "parse_error": "no JSON object found",
+      "schema_error": "not an object",
+      "n_lignes": 0
+    },
+    {
+      "wall_s": 4.9,
+      "load_s": 0.07,
+      "prompt_eval_s": 3.35,
+      "eval_s": 1.02,
+      "input_tokens": 7499,
+      "output_tokens": 63,
+      "done_reason": "stop",
+      "image_size": [
+        1131,
+        1600
+      ],
+      "tag": "page_02",
+      "json_strict": false,
+      "json_ok": false,
+      "schema_ok": false,
+      "parse_error": "no JSON object found",
+      "schema_error": "not an object",
+      "n_lignes": 0
+    }
+  ]
+}

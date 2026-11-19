@@ -1,0 +1,1 @@
+{"exercice_clos": "31/12/2024", "lignes": [{"montant_net_N": 9665481.84, "montant_net_N1": 8831813.73, "poste": "CAPITAUX PROPRES", "rubrique": "CAPITAUX PROPRES", "type": "rubrique"}, {"montant_net_N": 834198

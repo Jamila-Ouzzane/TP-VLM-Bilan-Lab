@@ -1,0 +1,25 @@
+```json
+{
+  "EXERCICE CLOS LE : 31/12/2024",
+  "EXERCICE PREC.": {
+    "NET": 2243.75,
+    "NET": 2243.75
+  },
+  "TOTAL I": {
+    "NET": 2243.75,
+    "NET": 2243.75
+  },
+  "TOTAL II": {
+    "NET": 2243.75,
+    "NET": 2243.75
+  },
+  "TOTAL III": {
+    "NET": 2243.75,
+    "NET": 2243.75
+  },
+  "TOTAL II+III": {
+    "NET": 2243.75,
+    "NET": 2243.75
+  }
+}
+```
