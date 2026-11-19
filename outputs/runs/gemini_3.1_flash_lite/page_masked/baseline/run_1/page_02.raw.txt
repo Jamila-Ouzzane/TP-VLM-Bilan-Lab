@@ -1,0 +1,35 @@
+Voici l'extraction des données du bilan (Passif) au format JSON :
+
+```json
+{
+  "nature": "passif",
+  "exercice_clos": "31/12/2024",
+  "unite": "MAD",
+  "lignes": [
+    { "poste": "CAPITAUX PROPRES", "type": "rubrique", "rubrique": null, "montant_net_N": 9665481.84, "montant_net_N1": 8831813.73 },
+    { "poste": "Capital social ou personnel (1)", "type": "poste", "rubrique": "CAPITAUX PROPRES", "montant_net_N": 500000.00, "montant_net_N1": 500000.00 },
+    { "poste": "Réserve légale", "type": "poste", "rubrique": "CAPITAUX PROPRES", "montant_net_N": 10000.00, "montant_net_N1": 10000.00 },
+    { "poste": "Report à nouveau (2)", "type": "poste", "rubrique": "CAPITAUX PROPRES", "montant_net_N": -20171.22, "montant_net_N1": -20171.22 },
+    { "poste": "Résultat nets en instance d'affectation (2)", "type": "poste", "rubrique": "CAPITAUX PROPRES", "montant_net_N": 8341984.95, "montant_net_N1": 7882724.80 },
+    { "poste": "Résultat net de l'exercice (2)", "type": "poste", "rubrique": "CAPITAUX PROPRES", "montant_net_N": 833668.11, "montant_net_N1": 459260.15 },
+    { "poste": "CAPITAUX PROPRES ASSIMILES", "type": "rubrique", "rubrique": null, "montant_net_N": null, "montant_net_N1": null },
+    { "poste": "DETTES DE FINANCEMENT", "type": "rubrique", "rubrique": null, "montant_net_N": 2147840.93, "montant_net_N1": 2566970.38 },
+    { "poste": "Autres dettes de financement", "type": "poste", "rubrique": "DETTES DE FINANCEMENT", "montant_net_N": 2147840.93, "montant_net_N1": 2566970.38 },
+    { "poste": "PROVISIONS DURABLES POUR RISQUES ET CHARGES", "type": "rubrique", "rubrique": null, "montant_net_N": 139434.00, "montant_net_N1": 139434.00 },
+    { "poste": "Provisions pour risques", "type": "poste", "rubrique": "PROVISIONS DURABLES POUR RISQUES ET CHARGES", "montant_net_N": 139434.00, "montant_net_N1": 139434.00 },
+    { "poste": "ECART DE CONVERSION - PASSIF", "type": "rubrique", "rubrique": null, "montant_net_N": null, "montant_net_N1": null },
+    { "poste": "TOTAL I (A+B+C+D+E)", "type": "total", "rubrique": null, "montant_net_N": 11952756.77, "montant_net_N1": 11538218.11 },
+    { "poste": "DETTES DU PASSIF CIRCULANT", "type": "rubrique", "rubrique": null, "montant_net_N": 8749120.96, "montant_net_N1": 9714581.11 },
+    { "poste": "Fournisseurs et comptes rattachés", "type": "poste", "rubrique": "DETTES DU PASSIF CIRCULANT", "montant_net_N": 98041.80, "montant_net_N1": 66800.50 },
+    { "poste": "Personnel - créditeur", "type": "poste", "rubrique": "DETTES DU PASSIF CIRCULANT", "montant_net_N": 6069.00, "montant_net_N1": 49847.72 },
+    { "poste": "Organisme sociaux", "type": "poste", "rubrique": "DETTES DU PASSIF CIRCULANT", "montant_net_N": 28594.50, "montant_net_N1": 16423.98 },
+    { "poste": "Etat - Créditeur", "type": "poste", "rubrique": "DETTES DU PASSIF CIRCULANT", "montant_net_N": 229371.67, "montant_net_N1": 239993.94 },
+    { "poste": "Autres créanciers", "type": "poste", "rubrique": "DETTES DU PASSIF CIRCULANT", "montant_net_N": 8387043.99, "montant_net_N1": 9341514.97 },
+    { "poste": "TOTAL II (F+G+H)", "type": "total", "rubrique": null, "montant_net_N": 8749120.96, "montant_net_N1": 9714581.11 },
+    { "poste": "TRESORERIE - PASSIF", "type": "rubrique", "rubrique": null, "montant_net_N": 418.74, "montant_net_N1": 418.74 },
+    { "poste": "Banques (Soldes créditeurs)", "type": "poste", "rubrique": "TRESORERIE - PASSIF", "montant_net_N": 418.74, "montant_net_N1": 418.74 },
+    { "poste": "TOTAL III", "type": "total", "rubrique": null, "montant_net_N": 418.74, "montant_net_N1": 418.74 },
+    { "poste": "TOTAL I+II+III", "type": "total", "rubrique": null, "montant_net_N": 20702296.47, "montant_net_N1": 21253217.96 }
+  ]
+}
+```

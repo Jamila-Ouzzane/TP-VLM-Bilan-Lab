@@ -1,0 +1,38 @@
+{
+  "exactitude": 1.0,
+  "cellules_ok": 112,
+  "cellules_total": 112,
+  "exactitude_globale": 1.0,
+  "toutes_cellules_ok": 278,
+  "toutes_cellules": 278,
+  "inventes": 0,
+  "lignes_trouvees": 90,
+  "lignes_ref": 90,
+  "types_erreurs": {},
+  "pages": [
+    {
+      "nature": "actif",
+      "cellules_ok": 68,
+      "cellules_total": 68,
+      "toutes_cellules_ok": 196,
+      "toutes_cellules": 196,
+      "lignes_trouvees": 49,
+      "lignes_ref": 49,
+      "lignes_extraites": 49,
+      "date_ok": true,
+      "erreurs": []
+    },
+    {
+      "nature": "passif",
+      "cellules_ok": 44,
+      "cellules_total": 44,
+      "toutes_cellules_ok": 82,
+      "toutes_cellules": 82,
+      "lignes_trouvees": 41,
+      "lignes_ref": 41,
+      "lignes_extraites": 41,
+      "date_ok": true,
+      "erreurs": []
+    }
+  ]
+}

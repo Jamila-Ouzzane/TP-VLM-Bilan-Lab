@@ -1,0 +1,181 @@
+{
+  "exactitude": 1.0,
+  "cellules_ok": 112,
+  "cellules_total": 112,
+  "exactitude_globale": 0.4173,
+  "toutes_cellules_ok": 116,
+  "toutes_cellules": 278,
+  "inventes": 0,
+  "lignes_trouvees": 46,
+  "lignes_ref": 90,
+  "types_erreurs": {
+    "zero_vide": 20
+  },
+  "pages": [
+    {
+      "nature": "actif",
+      "cellules_ok": 68,
+      "cellules_total": 68,
+      "toutes_cellules_ok": 68,
+      "toutes_cellules": 196,
+      "lignes_trouvees": 22,
+      "lignes_ref": 49,
+      "lignes_extraites": 22,
+      "date_ok": true,
+      "erreurs": [
+        {
+          "ligne": "Frais préliminaires",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "0.00",
+          "type": "zero_vide"
+        },
+        {
+          "ligne": "Frais préliminaires",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "0.00",
+          "type": "zero_vide"
+        },
+        {
+          "ligne": "IMMOBILISATIONS INCORPORELLES",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "0.00",
+          "type": "zero_vide"
+        },
+        {
+          "ligne": "IMMOBILISATIONS INCORPORELLES",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "0.00",
+          "type": "zero_vide"
+        },
+        {
+          "ligne": "Brevets, marques , droits et valeurs similaires",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "0.00",
+          "type": "zero_vide"
+        },
+        {
+          "ligne": "Brevets, marques , droits et valeurs similaires",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "0.00",
+          "type": "zero_vide"
+        },
+        {
+          "ligne": "Installations techniques, matériel et outillage",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "0.00",
+          "type": "zero_vide"
+        },
+        {
+          "ligne": "Installations techniques, matériel et outillage",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "0.00",
+          "type": "zero_vide"
+        },
+        {
+          "ligne": "Matériel de transport",
+          "col": "montant_net_N",
+          "ref": null,
+          "pred": "0.00",
+          "type": "zero_vide"
+        },
+        {
+          "ligne": "Matériel de transport",
+          "col": "montant_net_N1",
+          "ref": null,
+          "pred": "0.00",
+          "type": "zero_vide"
+        },
+        {
+          "ligne": "CREANCES DE L'ACTIF CIRCULANT",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "0.00",
+          "type": "zero_vide"
+        },
+        {
+          "ligne": "Fournisseurs débiteurs, avances et acomptes",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "0.00",
+          "type": "zero_vide"
+        },
+        {
+          "ligne": "Clients et comptes rattachés",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "0.00",
+          "type": "zero_vide"
+        },
+        {
+          "ligne": "Personnel - débiteur",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "0.00",
+          "type": "zero_vide"
+        },
+        {
+          "ligne": "Etat - débiteur",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "0.00",
+          "type": "zero_vide"
+        },
+        {
+          "ligne": "TOTAL II",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "0.00",
+          "type": "zero_vide"
+        },
+        {
+          "ligne": "TRESORERIE - ACTIF",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "0.00",
+          "type": "zero_vide"
+        },
+        {
+          "ligne": "Banques, T.G. et C.P. débiteurs",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "0.00",
+          "type": "zero_vide"
+        },
+        {
+          "ligne": "Caisses, régie d'avances et accréditifs",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "0.00",
+          "type": "zero_vide"
+        },
+        {
+          "ligne": "TOTAL III",
+          "col": "amort_prov_N",
+          "ref": null,
+          "pred": "0.00",
+          "type": "zero_vide"
+        }
+      ]
+    },
+    {
+      "nature": "passif",
+      "cellules_ok": 44,
+      "cellules_total": 44,
+      "toutes_cellules_ok": 48,
+      "toutes_cellules": 82,
+      "lignes_trouvees": 24,
+      "lignes_ref": 41,
+      "lignes_extraites": 24,
+      "date_ok": true,
+      "erreurs": []
+    }
+  ]
+}

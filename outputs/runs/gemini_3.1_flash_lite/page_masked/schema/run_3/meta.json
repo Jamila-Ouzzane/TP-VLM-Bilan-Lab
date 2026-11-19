@@ -1,0 +1,48 @@
+{
+  "backend": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "variant": "schema",
+  "run": 3,
+  "doc": "bilan_group_9",
+  "images": "masked",
+  "mode": "page",
+  "num_ctx": null,
+  "think": null,
+  "utc": "2026-11-18T13:33:43.645511+00:00",
+  "calls": [
+    {
+      "wall_s": 24.04,
+      "input_tokens": 2795,
+      "output_tokens": 4073,
+      "thought_tokens": null,
+      "finish_reason": "STOP",
+      "model_version": "gemini-3.1-flash-lite",
+      "http_attempts": 1,
+      "image_size": null,
+      "tag": "page_01",
+      "json_strict": true,
+      "json_ok": true,
+      "schema_ok": true,
+      "parse_error": null,
+      "schema_error": null,
+      "n_lignes": 49
+    },
+    {
+      "wall_s": 15.62,
+      "input_tokens": 2711,
+      "output_tokens": 3075,
+      "thought_tokens": null,
+      "finish_reason": "STOP",
+      "model_version": "gemini-3.1-flash-lite",
+      "http_attempts": 1,
+      "image_size": null,
+      "tag": "page_02",
+      "json_strict": true,
+      "json_ok": true,
+      "schema_ok": true,
+      "parse_error": null,
+      "schema_error": null,
+      "n_lignes": 41
+    }
+  ]
+}
